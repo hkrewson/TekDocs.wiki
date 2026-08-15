@@ -10,10 +10,10 @@ Align repository version metadata with the completed `0.8.10` roadmap work befor
 
 | Milestone | Scope |
 |---|---|
-| `0.8.11` | Block-native document schema and API completion, including migration of existing one-primary-block documents without changing rendered content. |
-| `0.8.12` | Block-first document editor with ordered insertion, movement, editing, copy, live reuse, pinned reuse, detach, and mixed block types. |
-| `0.8.13` | Permission-aware MSP/client block and document library, client-context discovery, entity search, document relationships, and the contextual right rail. |
-| `0.8.14` | Versioned client templates with copy/live/pinned placement rules, provenance, rollout previews, conflict handling, and controlled backfill. |
+| `0.8.11` | Complete — block-native document schema and API, including migration of existing one-primary-block documents without changing rendered content. |
+| `0.8.12` | Complete — block-first document editor with ordered insertion, editing, copy, live reuse, pinned reuse, detach, and mixed block types. |
+| `0.8.13` | Complete — permission-aware MSP/client block and document library, client-context discovery, entity search, document relationships, and the contextual right rail. |
+| `0.8.14` | Complete — versioned client templates with copy/live/pinned placement rules, provenance, rollout previews, conflict handling, and controlled backfill. |
 | `0.8.15` | Public remote document sources with Markdown/HTML ingestion, monitored changes, diffs, approval, SSRF controls, and retained source evidence. |
 
 See [Documentation composition backlog](Documentation-Composition-Backlog) for the target behavior and security boundaries.
