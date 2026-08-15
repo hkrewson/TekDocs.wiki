@@ -9,5 +9,6 @@
   - [Finalize setup](Finalize-Production-Setup)
 - [Production updates](Production-Updates)
 - [Scripts reference](Scripts-Reference)
+- [Documentation](Documentation)
 - [Roadmap](Roadmap)
-- [Documentation backlog](Documentation-Composition-Backlog)
+- [Documentation composition](Documentation-Composition-Backlog)

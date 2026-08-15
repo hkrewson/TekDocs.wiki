@@ -1,12 +1,12 @@
-# Documentation Composition Backlog
+# Documentation Composition
 
 ## Current state
 
-TekDocs already stores stable blocks, immutable block revisions, and ordered document placements. The current authoring surface creates one primary Markdown block for each document and reuses only another document’s primary block. This makes reuse appear document-sized even though the underlying placement model can support finer composition.
+TekDocs stores stable blocks, immutable block revisions, and ordered document placements. The authoring surface supports multiple independently addressable blocks in one document, mixed block types, local blocks, and reusable blocks discovered from an authorized library.
 
 ## Block-native documents
 
-A document should be an ordered composition of independently addressable blocks. A block may contain Markdown text or represent a typed object such as:
+A document is an ordered composition of independently addressable blocks. A block may contain Markdown text or represent a typed object such as:
 
 - rich Markdown text;
 - heading or section boundary;
@@ -42,7 +42,7 @@ Use “independent copy” rather than “static block” to avoid confusion wit
 
 ## MSP library from client context
 
-MSP documents and blocks need an explicit library classification:
+MSP documents and blocks use an explicit library classification:
 
 - private to the MSP workspace;
 - discoverable by authorized MSP staff while working in client contexts;
@@ -59,7 +59,7 @@ From a client document, authorized MSP staff should be able to search:
 - permitted TekDocs entities belonging to that client;
 - permitted MSP reference entities intended for cross-workspace use.
 
-The existing “add this MSP document to a client listing” operation should also be available from the client documentation page.
+The client documentation page can discover explicitly findable MSP library material without changing its ownership.
 
 ## Document relationships
 
@@ -82,7 +82,7 @@ Template changes must never silently overwrite client edits. A controlled rollou
 
 ## Public remote sources
 
-TekDocs may ingest a public HTTPS URL as a managed remote source. Markdown responses should remain Markdown; HTML responses should be converted through a strict, deterministic HTML-to-Markdown pipeline.
+TekDocs can ingest a public HTTPS URL as a managed remote source. Markdown responses remain Markdown; HTML responses are converted through a strict, deterministic HTML-to-Markdown pipeline.
 
 Remote source records should retain:
 

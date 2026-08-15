@@ -2,10 +2,6 @@
 
 TekDocs remains in active pre-1.0 development. Milestones are intentionally narrow; implementation, authorization, migration, browser, Docker, backup, and upgrade evidence must agree before a slice closes.
 
-## Immediate housekeeping
-
-Align repository version metadata with the completed `0.8.10` roadmap work before beginning the next feature slice. The source currently reports `0.8.8`.
-
 ## Documentation composition
 
 | Milestone | Scope |
@@ -14,7 +10,7 @@ Align repository version metadata with the completed `0.8.10` roadmap work befor
 | `0.8.12` | Complete — block-first document editor with ordered insertion, editing, copy, live reuse, pinned reuse, detach, and mixed block types. |
 | `0.8.13` | Complete — permission-aware MSP/client block and document library, client-context discovery, entity search, document relationships, and the contextual right rail. |
 | `0.8.14` | Complete — versioned client templates with copy/live/pinned placement rules, provenance, rollout previews, conflict handling, and controlled backfill. |
-| `0.8.15` | Public remote document sources with Markdown/HTML ingestion, monitored changes, diffs, approval, SSRF controls, and retained source evidence. |
+| `0.8.15` | Complete — public remote document sources with Markdown/HTML ingestion, monitored changes, diffs, approval, SSRF controls, and retained source evidence. |
 
 See [Documentation composition backlog](Documentation-Composition-Backlog) for the target behavior and security boundaries.
 
@@ -22,9 +18,9 @@ See [Documentation composition backlog](Documentation-Composition-Backlog) for t
 
 | Milestone | Scope |
 |---|---|
-| `0.8.16` | Document files and PDF.js inline viewing with quarantine, permission, accessibility, and hostile-file boundaries. |
-| `0.8.17` | Markdown, sanitized HTML, PDF, and DOCX exports with deterministic STATIC behavior and audit events. |
-| `0.8.18` | Secure Mermaid diagrams with deterministic STATIC/PDF output and accessible text or table fallbacks. |
+| `0.8.16` | Complete — document files and PDF.js inline viewing with quarantine, permission, accessibility, and hostile-file boundaries. |
+| `0.8.17` | Complete — Markdown, sanitized HTML, PDF, and DOCX exports with deterministic STATIC behavior and audit events. |
+| `0.8.18` | Complete — local, strict Mermaid rendering with sanitized SVG, deterministic source retention, bundle limits, and accessible source fallbacks. |
 
 ## Public beta
 
