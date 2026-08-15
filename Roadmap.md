@@ -1,0 +1,31 @@
+# TekDocs Roadmap
+
+TekDocs remains in active pre-1.0 development. Milestones are intentionally narrow; implementation, authorization, migration, browser, Docker, backup, and upgrade evidence must agree before a slice closes.
+
+## Immediate housekeeping
+
+Align repository version metadata with the completed `0.8.10` roadmap work before beginning the next feature slice. The source currently reports `0.8.8`.
+
+## Documentation composition
+
+| Milestone | Scope |
+|---|---|
+| `0.8.11` | Block-native document schema and API completion, including migration of existing one-primary-block documents without changing rendered content. |
+| `0.8.12` | Block-first document editor with ordered insertion, movement, editing, copy, live reuse, pinned reuse, detach, and mixed block types. |
+| `0.8.13` | Permission-aware MSP/client block and document library, client-context discovery, entity search, document relationships, and the contextual right rail. |
+| `0.8.14` | Versioned client templates with copy/live/pinned placement rules, provenance, rollout previews, conflict handling, and controlled backfill. |
+| `0.8.15` | Public remote document sources with Markdown/HTML ingestion, monitored changes, diffs, approval, SSRF controls, and retained source evidence. |
+
+See [Documentation composition backlog](Documentation-Composition-Backlog) for the target behavior and security boundaries.
+
+## File and rendering work
+
+| Milestone | Scope |
+|---|---|
+| `0.8.16` | Document files and PDF.js inline viewing with quarantine, permission, accessibility, and hostile-file boundaries. |
+| `0.8.17` | Markdown, sanitized HTML, PDF, and DOCX exports with deterministic STATIC behavior and audit events. |
+| `0.8.18` | Secure Mermaid diagrams with deterministic STATIC/PDF output and accessible text or table fallbacks. |
+
+## Public beta
+
+`0.9.0` begins feature freeze and public-beta stabilization: production install and update evidence, upgrade and recovery rehearsal, performance, accessibility, operator documentation, and resolution of release-blocking findings. A human third-party security review remains required before 1.0.
