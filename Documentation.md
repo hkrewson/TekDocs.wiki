@@ -1,25 +1,25 @@
 # Documentation
 
-TekDocs documents are ordered compositions of addressable blocks. Markdown is canonical; editor HTML and rendered diagrams are derived views.
+TekDocs opens documents as readable pages. Markdown is the canonical source; editor HTML and rendered diagrams are derived views.
 
 ## Create and edit
 
 1. Open **Documentation** in the MSP or client workspace.
-2. Select **New document**, enter a title and category, then save it.
-3. Add independently addressable blocks or edit an existing block.
-4. Use **Editor**, **Markdown**, **Preview**, and **Formatting help** for the current block.
+2. Select **New document**, enter a title and begin writing.
+3. Use the **+** control between sections to add text, headings, lists, tables, code, files, existing content, or a TekDocs record.
+4. Select existing content to edit it with **Editor**, **Markdown**, **Preview**, and **Formatting help**.
 
-Changes to a shared live block update every authorized live placement. A pinned placement retains its selected revision. An independent copy starts with the source content and then changes separately.
+Document settings, files, export, publication, history, sharing, and relationships remain available from the document toolbar without interrupting the reading view.
 
 ## Reuse and relationships
 
-The block library searches blocks owned by the current workspace and MSP blocks explicitly marked findable. Reusing a result creates a live or pinned placement. Detaching a placement creates a new block owned by the current workspace.
+**Existing content** searches content owned by the current workspace and MSP content explicitly made available to clients. A live reuse follows authorized source changes. **Keep this version** retains the selected revision. **Make an independent copy here** starts with the source content and can then change separately.
 
 Document relationships can connect a document to permitted people, sites, assets, licenses, files, networks, domains, certificates, credential references, services, vendors, products, and other documents. Search results never grant access to the related record.
 
 ## Templates
 
-Client templates define copy, live, or pinned behavior per block. A rollout preview identifies additions, updates, removals, and conflicts before applying changes. Independently modified client blocks are not silently overwritten.
+Client templates define copy, live, or retained-version behavior for each section. A rollout preview identifies additions, updates, removals, and conflicts before applying changes. Independently modified client content is not silently overwritten.
 
 ## Remote sources
 
