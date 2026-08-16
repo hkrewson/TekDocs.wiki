@@ -53,9 +53,38 @@ Files remain unavailable until they pass the configured scanning boundary. Autho
 
 ## Exports and STATIC publications
 
-Editable documents export as Markdown, sanitized HTML, PDF, or DOCX. DOCX files can be opened by Microsoft Word or imported into Google Docs.
+Open a document and select **Export**. Editable documents export as Markdown, sanitized HTML, PDF, DOCX, or a portable ZIP. Every download resolves one exact set of block revisions and authorized references. Editable exports use `-editable` filenames; they are snapshots for transfer and editing, not retained evidence.
+
+Portable ZIP always includes:
+
+- `manifest.json` with the source Workspace, exact block revision IDs and checksums, selected file descriptors, and a content digest;
+- `document/document.md` with resolved canonical Markdown; and
+- `document/document.html` with sanitized HTML.
+
+Files are private and are not added automatically. Select each primary-file version or attachment that the recipient is authorized to receive. TekDocs includes only files that still belong to the document, remain scanner-clean, and pass their retained size and checksum. A bundle is limited to 50 selected files and 50 MiB of file content.
+
+### DOCX fidelity
+
+| TekDocs content | DOCX behavior |
+|---|---|
+| Headings and paragraphs | Native Word headings and paragraphs |
+| Bold, italic, strike-through | Native run formatting |
+| Ordered and unordered lists | Native list paragraphs; nested indentation is retained |
+| Links | Clickable `http`, `https`, and `mailto` links |
+| Inline and fenced code | Monospaced text; fenced code uses a separate paragraph style |
+| Blockquotes | Separate italic quote paragraphs |
+| Tables | Native grid tables with bold header cells |
+| Horizontal rules | A visible separator paragraph |
+| Task-list markers | Retained as text; not converted to Word form controls |
+| TekDocs entity and file references | Permission-resolved labels/links; no live TekDocs card behavior |
+| Mermaid | Canonical Mermaid source as text; no embedded browser-rendered SVG |
+| Raw HTML, CSS, or MDX | Not executed or exported as active content |
+
+DOCX preserves document semantics, not exact browser typography or pagination. Microsoft Word and LibreOffice can open the file directly. To use Google Docs, upload the DOCX to Google Drive and open it with Google Docs; TekDocs does not connect to a Google account or create a live Google document. Review pagination, table widths, fonts, and page breaks after importing into any editor.
 
 A STATIC publication resolves live dependencies to exact revisions and retains canonical Markdown, sanitized HTML, a signed manifest, and its generated artifacts. Corrections create a superseding publication without overwriting the prior publication.
+
+STATIC exports use `-static` filenames and remain tied to the retained publication digest. A portable editable ZIP is deterministic and checksummed, but it is not a signed STATIC publication.
 
 ## Mermaid diagrams
 
