@@ -25,7 +25,7 @@ See [Documentation composition backlog](Documentation-Composition-Backlog) for t
 | `0.8.20` | Complete — previewed, transactional restructuring of legacy single-region documents into semantic sections with dependency refusal, immutable history, authorization, and recovery evidence. |
 | `0.8.21` | Complete — file-backed document creation, immutable primary-file versions, and local PDF.js navigation, zoom, search, accessible text, and download fallback. |
 | `0.8.22` | Complete — exact-revision portable export bundles, authorized attachment inclusion, export manifests, and DOCX/Google Docs fidelity guidance. |
-| `0.8.23` | Planned — hostile-input, authorization, accessibility, browser, scale, upgrade, backup/restore, and production-image stabilization for files and exports. |
+| `0.8.23` | Complete — hostile-input, authorization, accessibility, browser, scale, upgrade, backup/restore, and production-image stabilization for files and exports. |
 
 ## Public beta
 

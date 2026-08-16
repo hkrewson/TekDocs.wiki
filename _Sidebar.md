@@ -10,5 +10,6 @@
 - [Production updates](Production-Updates)
 - [Scripts reference](Scripts-Reference)
 - [Documentation](Documentation)
+  - [Files and attachments](Files-and-attachments)
 - [Roadmap](Roadmap)
 - [Documentation composition](Documentation-Composition-Backlog)

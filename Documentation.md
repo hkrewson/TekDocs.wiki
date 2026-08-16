@@ -51,6 +51,8 @@ Use the raw Markdown URL for a public GitHub Wiki page when available.
 
 Files remain unavailable until they pass the configured scanning boundary. Authorized users can download retained files. PDF files can be viewed inline through the locally hosted PDF.js viewer with page, zoom, and text-search controls; the browser does not send the file to an external viewing service. Other supported primary-file types remain available through explicit download.
 
+Downloads repeat authorization, scanner-state, size, and checksum verification. One bounded byte range supports resumable or incremental reads. If PDF.js cannot parse a scanner-clean file, TekDocs does not render it and retains an explicit original-file download path. See [Files and attachments](Files-and-attachments) for supported types, limits, audit behavior, and recovery boundaries.
+
 ## Exports and STATIC publications
 
 Open a document and select **Export**. Editable documents export as Markdown, sanitized HTML, PDF, DOCX, or a portable ZIP. Every download resolves one exact set of block revisions and authorized references. Editable exports use `-editable` filenames; they are snapshots for transfer and editing, not retained evidence.

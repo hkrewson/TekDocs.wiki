@@ -1,0 +1,32 @@
+# Files and attachments
+
+TekDocs stores document files in private managed storage. A file is unavailable until it passes the configured structural and malware-scanning boundary.
+
+## Supported files
+
+- PDF
+- PNG, JPEG, GIF, and WebP images
+- ZIP archives
+- UTF-8 Markdown, text, CSV, JSON, YAML, configuration, and log files
+
+Each file is limited to 10 MiB. ZIP archives also have limits for member count, expanded size, compression ratio, nesting, and paths. Encrypted archives, links, nested archives, active PDFs, executable/polyglot content, malformed structures, and corrupt archive members are rejected.
+
+## File-backed documents
+
+Choose **New document** and **Upload file** to make a managed file the document's primary content. Optional Markdown notes remain editable. **Replace file** creates a new retained primary-file version; it does not overwrite or remove the prior version.
+
+## PDF viewing
+
+Select **View PDF** to open the self-hosted PDF.js viewer. Page navigation, zoom, text search, accessible page text, keyboard close, and an explicit download fallback remain local to TekDocs. A PDF that passes scanning but cannot be parsed by the viewer is not rendered; the original authorized file remains available for download.
+
+## Downloads
+
+Downloads repeat authorization, scanner-state, retained-size, and SHA-256 checks. Responses are private, forced-download, `no-store`, and `nosniff`. TekDocs supports one byte range so an authorized client can resume or incrementally read a retained file. An invalid or unsatisfiable range fails without returning file bytes.
+
+Successful full and partial reads create value-free audit events. File names, content, checksums, byte ranges, and storage paths are not written to audit metadata.
+
+## Backup and recovery
+
+Managed attachments, primary-file versions, checksums, and retained STATIC publication artifacts are canonical recovery state. Editable Markdown, HTML, PDF, DOCX, and portable ZIP exports are generated when requested and are not separately retained in backups.
+
+Run the documented encrypted backup and recovery process before an upgrade. Recovery verification checks the retained source bytes and regenerates an editable export without adding it to managed storage.

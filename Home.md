@@ -19,6 +19,7 @@ TekDocs is a self-hosted MSP documentation and inventory platform built around r
 ## Use TekDocs
 
 - [Documentation](Documentation)
+- [Files and attachments](Files-and-attachments)
 
 ## Project direction
 
