@@ -11,6 +11,17 @@ TekDocs opens documents as readable pages. Markdown is the canonical source; edi
 
 Document settings, files, export, publication, history, sharing, and relationships remain available from the document toolbar without interrupting the reading view.
 
+### Restructure an older document
+
+Older documents may contain all Markdown in one content region. Conversion is optional; the document remains readable and editable without it.
+
+1. Open the document and select **Document settings**.
+2. Select **Review section conversion**.
+3. Review the proposed section boundaries, retained dependencies, warnings, and any reason the conversion cannot proceed.
+4. Select **Create sections** only when the preview is correct.
+
+The conversion retains the document's ownership, category, relationships, files, rendered order, and immutable revision history. Existing STATIC publications remain unchanged. TekDocs refuses conversion when the source is shared, pinned, nested, template-managed, or remotely monitored and changing it safely requires resolving that dependency first.
+
 ## Reuse and relationships
 
 **Existing content** searches content owned by the current workspace and MSP content explicitly made available to clients. A live reuse follows authorized source changes. **Keep this version** retains the selected revision. **Make an independent copy here** starts with the source content and can then change separately.

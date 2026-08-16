@@ -21,6 +21,8 @@ See [Documentation composition backlog](Documentation-Composition-Backlog) for t
 | `0.8.16` | Complete — document files and PDF.js inline viewing with quarantine, permission, accessibility, and hostile-file boundaries. |
 | `0.8.17` | Complete — Markdown, sanitized HTML, PDF, and DOCX exports with deterministic STATIC behavior and audit events. |
 | `0.8.18` | Complete — local, strict Mermaid rendering with sanitized SVG, deterministic source retention, bundle limits, and accessible source fallbacks. |
+| `0.8.19` | Complete — document-first reading and authoring correction, invisible content identity, contextual insertion and editing, responsive accessibility, and production-image closeout. |
+| `0.8.20` | Complete — previewed, transactional restructuring of legacy single-region documents into semantic sections with dependency refusal, immutable history, authorization, and recovery evidence. |
 
 ## Public beta
 
