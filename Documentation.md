@@ -11,6 +11,15 @@ TekDocs opens documents as readable pages. Markdown is the canonical source; edi
 
 Document settings, files, export, publication, history, sharing, and relationships remain available from the document toolbar without interrupting the reading view.
 
+### Create a document from a file
+
+1. Select **New document**, then **Upload file**.
+2. Enter the document title, choose a category, and select the primary file.
+3. Add optional Markdown notes.
+4. Select **Create file-backed document**.
+
+The file is not available until it passes the configured scanning boundary. To replace it, open the document and select **Replace file**. Replacement creates a new retained primary-file version; it does not overwrite the prior version. Open **Files** to download any retained version.
+
 ### Restructure an older document
 
 Older documents may contain all Markdown in one content region. Conversion is optional; the document remains readable and editable without it.
@@ -40,7 +49,7 @@ Use the raw Markdown URL for a public GitHub Wiki page when available.
 
 ## Files and PDF viewing
 
-Files remain unavailable until they pass the configured scanning boundary. Authorized users can download retained files. PDF files can be viewed inline through the locally hosted PDF.js viewer; the browser does not send the file to an external viewing service.
+Files remain unavailable until they pass the configured scanning boundary. Authorized users can download retained files. PDF files can be viewed inline through the locally hosted PDF.js viewer with page, zoom, and text-search controls; the browser does not send the file to an external viewing service. Other supported primary-file types remain available through explicit download.
 
 ## Exports and STATIC publications
 
