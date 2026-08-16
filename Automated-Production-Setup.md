@@ -14,7 +14,7 @@ The script:
 1. creates `.env` with production security settings;
 2. creates file-backed Django, PostgreSQL, encryption, publication-signing, and bootstrap secrets;
 3. applies the required secret ownership and permissions;
-4. pulls the backend and frontend GHCR images for the checked-out commit;
+4. pulls the backend, frontend, and isolated diagram-renderer GHCR images for the checked-out commit;
 5. verifies the embedded source revision and records immutable image digests;
 6. validates the Traefik network and Compose configuration;
 7. starts the production stack with the temporary bootstrap boundary;

@@ -29,7 +29,7 @@ The update script:
 1. refuses a dirty Git working tree;
 2. creates an encrypted backup;
 3. fast-forwards the checked-out branch from its configured upstream;
-4. pulls the GHCR image pair for the new commit;
+4. pulls the three GHCR images for the new commit;
 5. verifies their source-revision labels and resolves immutable digests;
 6. stops application services at the migration boundary;
 7. applies migrations;

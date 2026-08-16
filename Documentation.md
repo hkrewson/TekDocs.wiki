@@ -105,4 +105,4 @@ Include `accTitle` and `accDescr` in every diagram. TekDocs renders Mermaid loca
 
 A page can render up to 20 diagrams, with a maximum of 50,000 characters per diagram. Mermaid is loaded only when a rendered page contains a Mermaid fence.
 
-Markdown exports preserve the canonical Mermaid source. STATIC, HTML, PDF, and DOCX output retain a deterministic textual source fallback; the graphical SVG is currently a browser view and is not embedded in exported files.
+Markdown exports preserve the canonical Mermaid source. HTML and portable ZIP exports include sanitized SVG; PDF and DOCX include a deterministic PNG. Every format retains the authored title, description, and canonical source fallback. STATIC publications retain exact SVG and PNG artifacts and bind their checksums into the signed manifest. Editable exports fall back to source if rendering is unavailable; STATIC publication stops before creation when a required graphic cannot be produced.
