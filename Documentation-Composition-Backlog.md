@@ -97,3 +97,17 @@ Change detection should create a proposed revision and diff, then notify an auth
 Remote fetching must use the approved egress boundary with HTTPS-only public destinations, redirect limits, DNS-rebinding protection, private-address rejection, response size and time limits, allowed media types, safe decompression, and value-free logs. Authenticated sources require a later integration provider rather than embedding credentials in document records.
 
 For GitHub Wiki content, prefer the public raw Markdown source when available instead of converting the rendered GitHub page chrome from HTML.
+
+## ADR 0089: indirect document keys
+
+Document keys are document-local bindings, not a global namespace. Live rendering may resolve an authorized field or exact current block revision without rewriting canonical Markdown. Output that leaves the live authorization boundary must instead freeze one locked, bounded snapshot and retain deterministic provenance.
+
+The boundary is fail-closed: audience authorization is evaluated for the intended output, every distinct key must resolve, content transclusion must be standalone and acyclic, and no acknowledgement bypass can publish a marker or withheld value. STATIC v3 signatures bind the frozen output, resolution records, and retained artifacts. Editable portable v2 output uses the same resolver but remains explicitly unsigned and editable.
+
+Risk dispositions for this decision:
+
+- executable Markdown and renderer drift are constrained by inert field escaping and the maintained sanitizer pipeline;
+- publication audience is not authority, so client output repeats entity and field authorization for the client boundary;
+- immutable completeness is represented by exact revisions, source fingerprints, dependency chains, and artifact checksums;
+- evidence describes the inputs that produced it through one canonical, signed resolution section;
+- sequential row locks over composition, bindings, sources, revisions, references, files, and generated artifacts prevent mixed concurrent output.

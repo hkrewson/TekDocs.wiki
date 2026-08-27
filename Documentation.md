@@ -37,6 +37,28 @@ The conversion retains the document's ownership, category, relationships, files,
 
 Document relationships can connect a document to permitted people, sites, assets, licenses, files, networks, domains, certificates, credential references, services, vendors, products, and other documents. Search results never grant access to the related record.
 
+## Document keys
+
+Open **Keys** to give a document-local name to an authorized TekDocs record. A field key uses that name and an addressable field path:
+
+```text
+Serial <tekdocs://key/firewall.serial_number>
+```
+
+A content key targets an addressable document block and must be on a line by itself:
+
+```text
+<tekdocs://key/recovery_steps.content>
+```
+
+Live reading resolves keys dynamically without changing the stored Markdown or immutable block-revision checksum. Field values are inserted as inert Markdown text. Content keys pass the exact authorized block revision through the maintained Markdown, sanitizer, entity-reference, file-reference, and diagram pipeline. Referenced files must still be clean, active files owned by the destination document; a content key does not import another document's files. Content expansion is limited to 32 levels, 200 distinct keys, and 2 MiB of resolved Markdown; cycles and inline content keys are refused.
+
+Export and publication are fail-closed. A missing, retired, archived, empty, malformed, withheld, cross-Workspace, cyclic, or over-limit key stops the output before an export audit or STATIC record is created. Client-visible publication evaluates every record and field for that client audience rather than using the publisher's broader MSP permissions.
+
+STATIC manifest format `tekdocs-static-publication/v3` and portable manifest format `tekdocs-portable-document/v2` add a deterministic `key_resolutions` array. Each distinct expression records its frozen value, source entity and type, SHA-256 source fingerprint, `local` or `observed` provenance, one common resolution timestamp, and content dependency chain. Content records also identify the exact immutable block revision ID and number. STATIC uses the publication instant; deterministic editable exports use the newest retained input-state timestamp in the locked snapshot. The STATIC signature covers the resolved Markdown, sanitized HTML, complete manifest, and retained artifact checksums. Formats without keys carry an empty resolution array.
+
+Standalone Markdown, HTML, PDF, and DOCX downloads contain the frozen values and carry the `X-TekDocs-Content-Digest` for the same portable snapshot. They do not append provenance prose to the document body. Use the portable ZIP when the editable document and its complete resolution records must travel together; use STATIC when those records must also be immutable and signed.
+
 ## Templates
 
 Client templates define copy, live, or retained-version behavior for each section. A rollout preview identifies additions, updates, removals, and conflicts before applying changes. Independently modified client content is not silently overwritten.

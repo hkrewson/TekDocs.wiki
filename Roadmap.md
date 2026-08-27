@@ -28,6 +28,15 @@ See [Documentation composition backlog](Documentation-Composition-Backlog) for t
 | `0.8.23` | Complete — hostile-input, authorization, accessibility, browser, scale, upgrade, backup/restore, and production-image stabilization for files and exports. |
 | `0.8.24` | Complete — deterministic, sanitized graphical Mermaid artifacts for exact-revision HTML, PDF, DOCX, portable ZIP, and immutable STATIC output, with accessible source fallback. |
 
+## Indirect document keys
+
+| Milestone | Scope |
+|---|---|
+| `0.8.37` | Complete — permission-aware live field-key resolution with explicit unresolved and withheld markers. |
+| `0.8.38` | Complete — document-local binding declaration, authoring insertion, resolution reports, where-used discovery, and Workspace isolation. |
+| `0.8.39` | Complete — atomic publish/export field freeze, canonical provenance records, and exact-revision content keys. |
+| `0.8.40` | Planned — placement-level audience profiles under ADR 0090. |
+
 ## Public beta
 
 `0.9.0` begins feature freeze and public-beta stabilization: production install and update evidence, upgrade and recovery rehearsal, performance, accessibility, operator documentation, and resolution of release-blocking findings. A human third-party security review remains required before 1.0.
