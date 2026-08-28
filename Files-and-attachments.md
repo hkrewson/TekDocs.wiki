@@ -15,6 +15,12 @@ Each file is limited to 10 MiB. ZIP archives also have limits for member count, 
 
 Choose **New document** and **Upload file** to make a managed file the document's primary content. Optional Markdown notes remain editable. **Replace file** creates a new retained primary-file version; it does not overwrite or remove the prior version.
 
+## Workspace file browser
+
+Open **Files** to search every primary-file version and attachment you are authorized to read in the active Workspace. Each row identifies the owning document, file role, media type, retained size, and creation time. Open the owning document to continue editing, or use **Download** through the same protected boundary as the document editor.
+
+Files do not become independent records when they appear in this browser. Their ownership, authorization, retention, and recovery behavior remain attached to the document that contains them.
+
 ## PDF viewing
 
 Select **View PDF** to open the self-hosted PDF.js viewer. Page navigation, zoom, text search, accessible page text, keyboard close, and an explicit download fallback remain local to TekDocs. A PDF that passes scanning but cannot be parsed by the viewer is not rendered; the original authorized file remains available for download.
