@@ -35,7 +35,7 @@ See [Documentation composition backlog](Documentation-Composition-Backlog) for t
 | `0.8.37` | Complete — permission-aware live field-key resolution with explicit unresolved and withheld markers. |
 | `0.8.38` | Complete — document-local binding declaration, authoring insertion, resolution reports, where-used discovery, and Workspace isolation. |
 | `0.8.39` | Complete — atomic publish/export field freeze, canonical provenance records, and exact-revision content keys. |
-| `0.8.40` | Planned — placement-level audience profiles under ADR 0090. |
+| `0.8.40` | Complete — placement-level audience profiles under ADR 0090, with authoring previews, publication-time isolation, and a production-image upgrade rehearsal from `0.8.39`. |
 
 ## Public beta
 

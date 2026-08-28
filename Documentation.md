@@ -31,6 +31,14 @@ Older documents may contain all Markdown in one content region. Conversion is op
 
 The conversion retains the document's ownership, category, relationships, files, rendered order, and immutable revision history. Existing STATIC publications remain unchanged. TekDocs refuses conversion when the source is shared, pinned, nested, template-managed, or remotely monitored and changing it safely requires resolving that dependency first.
 
+### Set section audiences
+
+Every document section shows one audience badge. **MSP and client** appears in both publication editions, **MSP only** appears only in MSP-internal output, and **Client only** appears only in client-visible output. New and reused content starts as **MSP and client** unless an author chooses another profile. The primary section always remains shared.
+
+Open a section's action menu to change its profile. Nested content may narrow a shared parent's audience, but it cannot widen a restricted parent. Use the **Preview** selector above the document to inspect the MSP or client edition; preview mode is read-only and returns to the complete authoring composition through **All authoring content**.
+
+Audience filtering occurs before document keys, record references, files, diagrams, relationship projections, manifests, and signatures are resolved. An excluded section and its identifiers therefore do not enter the other audience's STATIC artifact or provenance. An editable export remains an internal, complete authoring snapshot and includes every section with its profile; it is not an approved client-distribution artifact.
+
 ## Reuse and relationships
 
 **Existing content** searches content owned by the current workspace and MSP content explicitly made available to clients. A live reuse follows authorized source changes. **Keep this version** retains the selected revision. **Make an independent copy here** starts with the source content and can then change separately.
@@ -55,7 +63,7 @@ Live reading resolves keys dynamically without changing the stored Markdown or i
 
 Export and publication are fail-closed. A missing, retired, archived, empty, malformed, withheld, cross-Workspace, cyclic, or over-limit key stops the output before an export audit or STATIC record is created. Client-visible publication evaluates every record and field for that client audience rather than using the publisher's broader MSP permissions.
 
-STATIC manifest format `tekdocs-static-publication/v3` and portable manifest format `tekdocs-portable-document/v2` add a deterministic `key_resolutions` array. Each distinct expression records its frozen value, source entity and type, SHA-256 source fingerprint, `local` or `observed` provenance, one common resolution timestamp, and content dependency chain. Content records also identify the exact immutable block revision ID and number. STATIC uses the publication instant; deterministic editable exports use the newest retained input-state timestamp in the locked snapshot. The STATIC signature covers the resolved Markdown, sanitized HTML, complete manifest, and retained artifact checksums. Formats without keys carry an empty resolution array.
+STATIC manifest format `tekdocs-static-publication/v4` and portable manifest format `tekdocs-portable-document/v3` retain the deterministic `key_resolutions` array and bind each included placement's audience profile. Each distinct key expression records its frozen value, source entity and type, SHA-256 source fingerprint, `local` or `observed` provenance, one common resolution timestamp, and content dependency chain. Content records also identify the exact immutable block revision ID and number. STATIC uses the publication instant; deterministic editable exports use the newest retained input-state timestamp in the locked snapshot. The STATIC signature covers the audience-filtered Markdown, sanitized HTML, complete manifest, and retained artifact checksums. Formats without keys carry an empty resolution array.
 
 Standalone Markdown, HTML, PDF, and DOCX downloads contain the frozen values and carry the `X-TekDocs-Content-Digest` for the same portable snapshot. They do not append provenance prose to the document body. Use the portable ZIP when the editable document and its complete resolution records must travel together; use STATIC when those records must also be immutable and signed.
 

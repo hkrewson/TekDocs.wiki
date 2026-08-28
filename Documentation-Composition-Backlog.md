@@ -102,7 +102,7 @@ For GitHub Wiki content, prefer the public raw Markdown source when available in
 
 Document keys are document-local bindings, not a global namespace. Live rendering may resolve an authorized field or exact current block revision without rewriting canonical Markdown. Output that leaves the live authorization boundary must instead freeze one locked, bounded snapshot and retain deterministic provenance.
 
-The boundary is fail-closed: audience authorization is evaluated for the intended output, every distinct key must resolve, content transclusion must be standalone and acyclic, and no acknowledgement bypass can publish a marker or withheld value. STATIC v3 signatures bind the frozen output, resolution records, and retained artifacts. Editable portable v2 output uses the same resolver but remains explicitly unsigned and editable.
+The boundary is fail-closed: audience authorization is evaluated for the intended output, every distinct key must resolve, content transclusion must be standalone and acyclic, and no acknowledgement bypass can publish a marker or withheld value. STATIC v4 signatures bind the filtered output, placement profiles, resolution records, and retained artifacts. Editable portable v3 output retains the complete authoring composition and remains explicitly unsigned and editable.
 
 Risk dispositions for this decision:
 
@@ -111,3 +111,25 @@ Risk dispositions for this decision:
 - immutable completeness is represented by exact revisions, source fingerprints, dependency chains, and artifact checksums;
 - evidence describes the inputs that produced it through one canonical, signed resolution section;
 - sequential row locks over composition, bindings, sources, revisions, references, files, and generated artifacts prevent mixed concurrent output.
+
+## ADR 0090: placement-level audience profiles
+
+Audience policy belongs to a document placement, not to a reusable block. The same block may be shared in one document, MSP-internal in another, and client-visible-only in a third without changing the block or its immutable revisions.
+
+Every placement has one bounded profile:
+
+- `shared` participates in both MSP-internal and client-visible compositions;
+- `msp_internal` participates only in MSP-internal compositions;
+- `client_visible` participates only in client-visible compositions.
+
+Existing placements and every primary root placement are `shared`. A child may narrow its parent's audience set but may not widen it: a restricted parent can therefore contain only children with the same restricted profile. Authoring retains the complete composition and makes every profile explicit. Audience preview and STATIC publication derive filtered compositions without rewriting canonical Markdown.
+
+Filtering happens before keys, entity mentions, attachments, diagrams, relationship projections, and signatures are resolved. Excluded placement content and metadata never enter an audience artifact or its provenance. Included placement records bind their profile into the signed manifest. Profile edits use the existing document-edit permission, record value-free audit metadata, and serialize with publication through the composition row locks.
+
+Risk dispositions for this decision:
+
+- audience profile is a rendering boundary, not a substitute for workspace, entity, field, or portal authorization;
+- direct database guards enforce valid profiles, a shared primary placement, and parent/child audience subset rules;
+- an empty, invalid, or concurrently changed audience composition fails closed before artifacts or approval events exist;
+- editable internal exports retain all placements and their profiles but are not approved client-distribution artifacts;
+- client-visible exclusion tests cover Markdown, identifiers, keys, references, files, diagrams, manifests, signatures, logs, and portal responses.
