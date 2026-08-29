@@ -11,5 +11,6 @@
 - [Scripts reference](Scripts-Reference)
 - [Documentation](Documentation)
   - [Files and attachments](Files-and-attachments)
+- [Reminders and activity](Audit-and-activity)
 - [Roadmap](Roadmap)
 - [Documentation composition](Documentation-Composition-Backlog)

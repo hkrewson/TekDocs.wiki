@@ -37,6 +37,7 @@ See [Documentation composition backlog](Documentation-Composition-Backlog) for t
 | `0.8.39` | Complete — atomic publish/export field freeze, canonical provenance records, and exact-revision content keys. |
 | `0.8.40` | Complete — placement-level audience profiles under ADR 0090, with authoring previews, publication-time isolation, and a production-image upgrade rehearsal from `0.8.39`. |
 | `0.8.41` | Complete — truthful Overview and navigation, Workspace file and certificate views, supplier-catalog discovery, document deep links, and permission-filtered global search. |
+| `0.8.42` | Complete — document ownership and health, reminders and activity, full-content faceted search, collections and tags, and assigned review decisions. |
 
 ## Public beta
 

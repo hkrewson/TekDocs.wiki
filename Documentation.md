@@ -11,6 +11,29 @@ TekDocs opens documents as readable pages. Markdown is the canonical source; edi
 
 Document settings, files, export, publication, history, sharing, and relationships remain available from the document toolbar without interrupting the reading view.
 
+## Find and organize content
+
+Documentation search examines both document titles and resolved Markdown. Results show a matching excerpt and can be narrowed by category, collection, tag, health, or document/template type. Collections provide a stable browsing group; tags are short lower-case labels and can be shared across collections.
+
+Select **Content health** to focus on documents that need attention. The health state is derived from ownership, due date, and review workflow:
+
+- **unowned** has no responsible owner;
+- **stale** has reached its review date;
+- **unreviewed** has not received a current approval;
+- **pending** is assigned to a reviewer;
+- **changes requested** needs author action; and
+- **current** has an owner and a current approval without an overdue date.
+
+Open **Document settings** to set the owner, review date, collection, and tags. Saving these fields does not revise the document body.
+
+## Request and decide a review
+
+1. Open **Document settings** and choose an authorized reviewer.
+2. Add an optional request note, then select **Send for review**.
+3. The assigned reviewer opens the same panel, records either **Approve** or **Request changes**, and supplies a decision note.
+
+Only the assigned reviewer can decide the request. Editing document content after approval returns it to **unreviewed**; workflow approval is not a substitute for an immutable STATIC publication approval.
+
 ### Create a document from a file
 
 1. Select **New document**, then **Upload file**.
