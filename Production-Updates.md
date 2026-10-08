@@ -51,4 +51,9 @@ this as a repository-authority fault: inspect and reconcile the affected
 Workspace before retrying, and confirm the application is healthy afterward.
 Do not replace a valid earlier backup with the failed attempt.
 
+If repository bundle creation or archive writing runs out of space, TekDocs
+does not publish that repository recovery artifact. Free space safely, confirm
+the accepted repository heads still match PostgreSQL, and retry the backup.
+This safeguard does not replace a full-disk recovery rehearsal for the host.
+
 Use `--skip-backup` only after creating and verifying a separate VM or volume snapshot.
