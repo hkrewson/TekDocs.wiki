@@ -9,6 +9,13 @@ frontmatter from the Git revision shown in the editor. Unsaved browser edits
 are not included. This is one editable source file, not a complete bundle of
 included fragments or attachments, Git history, or a backup.
 
+**Download current Markdown snapshot** saves a bounded ZIP of the current Markdown
+files in the selected Workspace at one accepted, indexed Git revision. It
+preserves source bytes and includes a file-hash manifest. The ZIP is
+unsanitized; review it before sharing. Historical pinned fragment versions,
+attachment bytes, database records, and Git history are not included, so it
+is not a complete dependency bundle or backup.
+
 ## Create and edit
 
 1. Open **Documentation** in the MSP or client workspace.
