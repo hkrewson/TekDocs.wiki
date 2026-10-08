@@ -133,3 +133,9 @@ Risk dispositions for this decision:
 - an empty, invalid, or concurrently changed audience composition fails closed before artifacts or approval events exist;
 - editable internal exports retain all placements and their profiles but are not approved client-distribution artifacts;
 - client-visible exclusion tests cover Markdown, identifiers, keys, references, files, diagrams, manifests, signatures, logs, and portal responses.
+
+## Repository publication notifications
+
+An independently authorized client-delivery decision makes a signed repository publication eligible for the client portal and queues a publication notice for that exact organization. The notice opens the publication in **New publications**. An internal release alone does not notify clients.
+
+If a delivered publication is superseded or withdrawn, TekDocs queues a generic access-change notice with no link or withdrawn title. Inbox and email delivery recheck current access before showing an availability notice, so a queued notice cannot reopen a revoked publication. Notification payloads contain only the audience and identifiers; Markdown, retained files, and document keys are not copied into the outbox. These internal topics are not outbound webhook subscriptions.
