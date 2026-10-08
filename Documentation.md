@@ -17,6 +17,13 @@ bytes and includes a commit/path/hash/role manifest. It is unsanitized; review i
 before sharing. Attachment bytes, database records, and Git history are not
 included, so it is not a complete dependency bundle or backup.
 
+An operator can check a downloaded ZIP offline with
+`python manage.py verify_repository_source_snapshot /path/to/source.zip` in a
+TekDocs backend environment. The check rejects missing, altered, duplicate, or
+unlisted files and reports whether the manifest and Markdown agree. It does not
+authenticate the ZIP against the original Git repository, restore anything, or
+verify attachments or database records.
+
 ## Create and edit
 
 1. Open **Documentation** in the MSP or client workspace.
