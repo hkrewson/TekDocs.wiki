@@ -151,6 +151,8 @@ An authorized staff publisher can create a signed, immutable repository STATIC r
 
 A different MFA-enabled approver can mark the intact repository STATIC record released for a future delivery path, or withdraw it later with a reason. A new independently signed and authorized record can explicitly supersede the current active release for that exact Workspace document. The old record remains verifiable and stays superseded even if the replacement is later withdrawn. These append-only internal decisions do not make either record available to clients or send notifications.
 
+Staff can make a further, explicit client-delivery authorization for the active repository STATIC record. TekDocs rechecks the signed retained files and the current client visibility of referenced entities; withdrawal or supersession makes the authorization ineffective. This is a preparation step only. Repository content and downloads are not yet available in the client portal.
+
 ## Mermaid diagrams
 
 Create a diagram with a fenced `mermaid` block:
