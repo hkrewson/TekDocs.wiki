@@ -108,15 +108,16 @@ Downloads repeat authorization, scanner-state, size, and checksum verification. 
 
 ## Exports and STATIC publications
 
-For the `0.9.7` transition, authorized staff can request a sanitized Git ZIP
-through the integrations API with `include_repository: true`. This includes
+For the `0.9.7` transition, authorized staff can select **Git exports** in
+Integrations and include the repository Markdown snapshot, legacy documents,
+published copies, or a combination in a sanitized ZIP. This includes
 all Markdown files from one Workspace's accepted, fully indexed repository
 commit and records that commit and each sanitized file hash in the manifest.
 Known credential-reference IDs, key bindings, 1Password links and live
 managed-attachment links are omitted. The retained ZIP is a snapshot for
 review or transfer, not a full backup, editable export, or Git-history copy.
-Review authored prose for other secrets before sharing it. Repository selection
-in the browser and other format parity are still pending.
+Review authored prose for other secrets before sharing it. The selection stays
+in place if creation fails. Other export formats remain pending.
 
 Open a document and select **Export**. Editable documents export as Markdown, sanitized HTML, PDF, DOCX, or a portable ZIP. Every download resolves one exact set of block revisions and authorized references. Editable exports use `-editable` filenames; they are snapshots for transfer and editing, not retained evidence.
 
