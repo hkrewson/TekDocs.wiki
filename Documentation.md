@@ -2,6 +2,13 @@
 
 TekDocs opens documents as readable pages. Markdown is the canonical source; editor HTML and rendered diagrams are derived views.
 
+The separate staff-only **Repository content** editor works with canonical
+Git-backed Markdown documents and reusable fragments in the selected Workspace.
+Its **Download loaded Markdown file** control saves the exact source and portable
+frontmatter from the Git revision shown in the editor. Unsaved browser edits
+are not included. This is one editable source file, not a complete bundle of
+included fragments or attachments, Git history, or a backup.
+
 ## Create and edit
 
 1. Open **Documentation** in the MSP or client workspace.
