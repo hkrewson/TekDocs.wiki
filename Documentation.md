@@ -141,7 +141,7 @@ A STATIC publication resolves live dependencies to exact revisions and retains c
 
 STATIC exports use `-static` filenames and remain tied to the retained publication digest. A portable editable ZIP is deterministic and checksummed, but it is not a signed STATIC publication.
 
-During the `0.9.7` transition, authorized staff can review a retained PDF and its referenced retained files made from an exact managed-Git snapshot. These private, integrity-checked downloads are not an approved STATIC publication and are not available in the client portal. File review forces a generic download instead of displaying untrusted file content inline.
+During the `0.9.7` transition, authorized staff can review retained sanitized HTML, a PDF, and referenced retained files made from an exact managed-Git snapshot. These private, integrity-checked downloads are not an approved STATIC publication and are not available in the client portal. HTML and file review force downloads instead of displaying their content inline.
 
 ## Mermaid diagrams
 
