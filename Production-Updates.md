@@ -63,4 +63,10 @@ This is not evidence from a host whose filesystem actually filled. On a real
 capacity failure, preserve the last valid recovery set, free space safely,
 confirm service health, and rerun the backup and restore verification.
 
+The local restore rehearsal includes a Markdown document, a revised reusable
+fragment, and a document pin to the fragment's earlier Git revision. It checks
+both current and historical content after restoring without external network
+access. Operators should still rehearse recovery with their own retained data
+and protected off-host recovery set before relying on it in production.
+
 Use `--skip-backup` only after creating and verifying a separate VM or volume snapshot.
