@@ -23,6 +23,9 @@ TekDocs backend environment. The check rejects missing, altered, duplicate, or
 unlisted files and reports whether the manifest and Markdown agree. It does not
 authenticate the ZIP against the original Git repository, restore anything, or
 verify attachments or database records.
+It also checks that every historical Markdown file required by includes,
+template sources or copy provenance is present, and that no unrelated historical
+file is claimed as a dependency.
 
 ## Create and edit
 
