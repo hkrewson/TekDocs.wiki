@@ -11,12 +11,11 @@ included fragments or attachments, Git history, or a backup.
 
 **Download Markdown source snapshot** saves a bounded ZIP of the current Markdown
 files in the selected Workspace at one accepted, indexed Git revision, plus
-reachable pinned fragment versions. Nested live includes inside a pinned
-fragment come from that historical revision too. The ZIP preserves source
-bytes and includes a commit/path/hash manifest. It is unsanitized; review it
-before sharing. Template-source and copy-provenance history, attachment bytes,
-database records, and Git history are not included, so it is not a complete
-dependency bundle or backup.
+reachable historical include, template-source, and copy-provenance Markdown.
+Nested dependencies use each historical file's revision. The ZIP preserves source
+bytes and includes a commit/path/hash/role manifest. It is unsanitized; review it
+before sharing. Attachment bytes, database records, and Git history are not
+included, so it is not a complete dependency bundle or backup.
 
 ## Create and edit
 
