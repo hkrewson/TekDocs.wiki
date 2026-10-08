@@ -45,4 +45,10 @@ commit itself still exists. Keep the recovery key separately and rehearse a
 network-isolated restore before relying on a backup; optional GitHub copies
 are not a substitute for this recovery set.
 
+Backup also refuses a managed Git head that differs from PostgreSQL's accepted
+commit. A failed attempt does not produce a usable partial recovery set. Treat
+this as a repository-authority fault: inspect and reconcile the affected
+Workspace before retrying, and confirm the application is healthy afterward.
+Do not replace a valid earlier backup with the failed attempt.
+
 Use `--skip-backup` only after creating and verifying a separate VM or volume snapshot.
