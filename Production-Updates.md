@@ -56,4 +56,11 @@ does not publish that repository recovery artifact. Free space safely, confirm
 the accepted repository heads still match PostgreSQL, and retry the backup.
 This safeguard does not replace a full-disk recovery rehearsal for the host.
 
+The supported-backup rehearsal also covers a size-limited encrypted artifact
+write: the failed attempt leaves no final or partial set, the source backend
+returns to health, and a normal backup can be retried and restored offline.
+This is not evidence from a host whose filesystem actually filled. On a real
+capacity failure, preserve the last valid recovery set, free space safely,
+confirm service health, and rerun the backup and restore verification.
+
 Use `--skip-backup` only after creating and verifying a separate VM or volume snapshot.
