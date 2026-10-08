@@ -68,5 +68,9 @@ fragment, and a document pin to the fragment's earlier Git revision. It checks
 both current and historical content after restoring without external network
 access. Operators should still rehearse recovery with their own retained data
 and protected off-host recovery set before relying on it in production.
+The rehearsal also checks that the MSP repository retains the client's
+portable directory entry while the client's Markdown restores in its own
+repository, with neither Workspace's document appearing in the other. This
+does not replace permission or production cutover validation.
 
 Use `--skip-backup` only after creating and verifying a separate VM or volume snapshot.
