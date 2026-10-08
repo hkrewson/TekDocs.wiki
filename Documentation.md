@@ -143,6 +143,8 @@ STATIC exports use `-static` filenames and remain tied to the retained publicati
 
 During the `0.9.7` transition, authorized staff can review retained sanitized HTML, a PDF, and referenced retained files made from an exact managed-Git snapshot. These private, integrity-checked downloads are not an approved STATIC publication and are not available in the client portal. HTML and file review force downloads instead of displaying their content inline.
 
+After a separate reviewer accepts client-visible repository evidence, an authorized staff publisher can create one immutable package candidate. TekDocs rechecks the retained source and artifacts, then binds their hashes and review decision to the exact organization workspace. This internal handoff does not approve or distribute a STATIC publication; the current client publication flow is unchanged.
+
 ## Mermaid diagrams
 
 Create a diagram with a fenced `mermaid` block:
