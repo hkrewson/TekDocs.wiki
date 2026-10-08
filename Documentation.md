@@ -145,7 +145,9 @@ During the `0.9.7` transition, authorized staff can review retained sanitized HT
 
 After a separate reviewer accepts client-visible repository evidence, an authorized staff publisher can create one immutable package candidate. TekDocs rechecks the retained source and artifacts, then binds their hashes and review decision to the exact organization workspace. This internal handoff does not approve or distribute a STATIC publication; the current client publication flow is unchanged.
 
-A different MFA-enabled approver can then authorize or reject that exact package with a reason. TekDocs verifies the retained evidence again before recording the immutable decision. Authorization is a gate for a future repository publication record, not permission for client download or portal display.
+A different MFA-enabled approver can then authorize or reject that exact package with a reason. TekDocs verifies the retained evidence again before recording the immutable decision. Authorization is required before creating a repository STATIC record; it does not grant permission for client download or portal display.
+
+An authorized staff publisher can create a signed, immutable repository STATIC record from an authorized package. It binds the exact retained Git source and artifact checksums and can be verified after the live source changes. This is still an internal record: it does not appear in client publications or permit a client download. Release, withdrawal, and supersession controls are required before client delivery.
 
 ## Mermaid diagrams
 
