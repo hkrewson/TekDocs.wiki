@@ -36,4 +36,13 @@ The update script:
 8. starts the updated stack and verifies readiness;
 9. stores the deployed image digests only after the update passes.
 
+The encrypted backup includes PostgreSQL, managed files, deployment secrets,
+and complete local Git repository bundles. TekDocs checks the repository's
+Git objects before making a bundle, validates each bundle before destructive
+restore, and checks the restored repository against the database afterward.
+A missing file object can therefore stop backup or restore even when the Git
+commit itself still exists. Keep the recovery key separately and rehearse a
+network-isolated restore before relying on a backup; optional GitHub copies
+are not a substitute for this recovery set.
+
 Use `--skip-backup` only after creating and verifying a separate VM or volume snapshot.
