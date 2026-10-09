@@ -9,6 +9,19 @@ frontmatter from the Git revision shown in the editor. Unsaved browser edits
 are not included. This is one editable source file, not a complete bundle of
 included fragments or attachments, Git history, or a backup.
 
+**Download editable bundle with referenced files** saves the same accepted
+Markdown snapshot plus every managed file linked from its current or reachable
+historical Markdown. The ZIP is bounded and refuses missing, archived, unclean,
+altered, or foreign-Workspace files. Its manifest lists file identities,
+owning documents, sizes, and checksums. This is unsanitized and may contain
+sensitive content. It excludes unsaved edits, database records, Git history,
+and unreferenced files; it is not a backup.
+
+An operator can check this ZIP offline with
+`python manage.py verify_repository_editable_bundle /path/to/editable.zip`.
+That checks internal Markdown/file completeness and byte integrity, not the
+original Git repository or live database custody.
+
 **Download Markdown source snapshot** saves a bounded ZIP of the current Markdown
 files in the selected Workspace at one accepted, indexed Git revision, plus
 reachable historical include, template-source, and copy-provenance Markdown.
