@@ -6,7 +6,9 @@ For older database-authored documents copied into a Workspace repository, the
 staff migration status is a shadow check, not an authority switch. It verifies
 the retained bytes of each ordinary document attachment before reporting the
 copy in sync and its repository read matched. A missing or changed file blocks
-that match until repaired; legacy document reads and writes remain authoritative.
+that match until repaired. Status also requires the copied Markdown to match
+the accepted Git revision byte-for-byte; legacy document reads and writes
+remain authoritative.
 
 The separate staff-only **Repository content** editor works with canonical
 Git-backed Markdown documents and reusable fragments in the selected Workspace.
