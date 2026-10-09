@@ -2,6 +2,12 @@
 
 TekDocs stores document files in private managed storage. A file is unavailable until it passes the configured structural and malware-scanning boundary.
 
+The legacy document editor currently owns uploads. A document created only in
+the separate Git-backed repository editor cannot yet own a managed file, even
+though its Markdown can contain a file-link reference. That ownership path is
+still part of the 0.9.7 work; the repository editable bundle is not an upload
+or authority-handoff mechanism.
+
 ## Supported files
 
 - PDF
