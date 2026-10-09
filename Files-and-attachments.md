@@ -5,10 +5,11 @@ TekDocs stores document files in private managed storage. A file is unavailable 
 The legacy document editor remains the complete file workflow. An authorized
 staff API can now upload an ordinary attachment to an accepted, indexed Git
 document in its exact Workspace. It uses the same scanner and private storage
-as legacy uploads. A Git-only document still cannot display or download that
-file through its repository detail route, and the repository editor has no
-upload control yet. Rendering, download, export, publication, and recovery
-parity remain 0.9.7 gates; this is not an authority handoff.
+as legacy uploads. Its authorized staff detail route now displays a file link
+only after checking retained bytes, and the private download repeats that check
+for full and ranged reads. The repository editor has no upload control yet;
+editable export, publication, recovery, and full authority parity remain 0.9.7
+gates. This is not an authority handoff.
 
 ## Supported files
 
@@ -27,7 +28,11 @@ Choose **New document** and **Upload file** to make a managed file the document'
 
 Open **Files** to search every primary-file version and attachment you are authorized to read in the active Workspace. Each row identifies the owning document, file role, media type, retained size, and creation time. Open the owning document to continue editing, or use **Download** through the same protected boundary as the document editor.
 
-Files do not become independent records when they appear in this browser. Their ownership, authorization, retention, and recovery behavior remain attached to the document that contains them.
+Files do not become independent records when they appear in this browser. Their
+ownership, authorization, retention, and recovery behavior remain attached to
+the document that contains them. The current Files browser lists
+legacy-document files; Git-only files are available through their repository
+document link and staff download route, not this browser yet.
 
 ## PDF viewing
 
