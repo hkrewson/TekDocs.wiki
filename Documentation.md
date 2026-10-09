@@ -152,7 +152,8 @@ published copies, or a combination in a sanitized ZIP. This includes
 all Markdown files from one Workspace's accepted, fully indexed repository
 commit and records that commit and each sanitized file hash in the manifest.
 Known credential-reference IDs, key bindings, 1Password links and live
-managed-attachment links are omitted. The retained ZIP is a snapshot for
+managed-attachment links are omitted, including mixed-case TekDocs URI spelling.
+The retained ZIP is a snapshot for
 review or transfer, not a full backup, editable export, or Git-history copy.
 Review authored prose for other secrets before sharing it. The selection stays
 in place if creation fails. Other export formats remain pending.
