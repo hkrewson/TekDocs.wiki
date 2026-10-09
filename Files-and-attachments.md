@@ -36,3 +36,5 @@ Successful full and partial reads create value-free audit events. File names, co
 Managed attachments, primary-file versions, checksums, and retained STATIC publication artifacts are canonical recovery state. Editable Markdown, HTML, PDF, DOCX, and portable ZIP exports are generated when requested and are not separately retained in backups.
 
 Run the documented encrypted backup and recovery process before an upgrade. Recovery verification checks the retained source bytes and regenerates an editable export without adding it to managed storage.
+
+The network-isolated recovery rehearsal also verifies one client-owned file linked from canonical repository Markdown. It compares the exact editable-bundle digest before backup and after restore and reads the restored file through TekDocs' checksum check. This is evidence for that supported recovery path, not a claim that the editable ZIP itself is a backup or that all legacy document authority has moved to Git.
