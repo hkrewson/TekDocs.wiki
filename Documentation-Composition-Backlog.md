@@ -134,6 +134,15 @@ Risk dispositions for this decision:
 - editable internal exports retain all placements and their profiles but are not approved client-distribution artifacts;
 - client-visible exclusion tests cover Markdown, identifiers, keys, references, files, diagrams, manifests, signatures, logs, and portal responses.
 
+## Repository publication attachment identity
+
+Repository Markdown links to managed attachments use the public attachment
+Entity ID shown by TekDocs. Internal publication evidence retains and verifies
+the exact file bytes under that ID; historical evidence using a database record
+ID remains readable. Missing, foreign, archived, unclean, or changed files
+block new retention. This does not put attachments in Git or make an editable
+source ZIP a backup.
+
 ## Repository publication notifications
 
 An independently authorized client-delivery decision makes a signed repository publication eligible for the client portal and queues a publication notice for that exact organization. The notice opens the publication in **New publications**. An internal release alone does not notify clients.
