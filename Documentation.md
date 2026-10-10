@@ -200,7 +200,7 @@ A STATIC publication resolves live dependencies to exact revisions and retains c
 
 STATIC exports use `-static` filenames and remain tied to the retained publication digest. A portable editable ZIP is deterministic and checksummed, but it is not a signed STATIC publication.
 
-During the `0.9.7` transition, authorized staff can review retained sanitized HTML, a PDF, and referenced retained files made from an exact managed-Git snapshot. These private, integrity-checked downloads are not an approved STATIC publication and are not available in the client portal. HTML and file review force downloads instead of displaying their content inline.
+During the `0.9.7` transition, authorized staff can review retained sanitized HTML, a PDF, and referenced retained files made from an exact managed-Git snapshot. Files owned by the Git document no longer require a matching legacy document for this evidence path; TekDocs checks their exact Workspace and document owner before freezing the bytes. These private, integrity-checked review downloads are not an approved STATIC publication and are not available in the client portal. HTML and file review force downloads instead of displaying their content inline.
 
 After a separate reviewer accepts client-visible repository evidence, an authorized staff publisher can create one immutable package candidate. TekDocs rechecks the retained source and artifacts, then binds their hashes and review decision to the exact organization workspace. This internal handoff does not approve or distribute a STATIC publication; the current client publication flow is unchanged.
 
@@ -212,7 +212,7 @@ A different MFA-enabled approver can mark the intact repository STATIC record re
 
 Staff can make a further, explicit client-delivery authorization for the active repository STATIC record. TekDocs rechecks the signed retained files and the current client visibility of referenced entities; withdrawal or supersession makes the authorization ineffective. Authorization alone does not create client access.
 
-An authorized repository STATIC record can now be read through exact-client portal API routes. The routes list current records, return retained sanitized HTML, and offer an integrity-checked PDF download. They recheck authorization on each request and hide withdrawn, superseded, damaged, or no-longer-client-visible records. These records are not yet merged into the portal Documentation screen, and retained attachment downloads are not yet available to clients.
+An authorized repository STATIC record can now be read through exact-client portal API routes. The routes list current records, return retained sanitized HTML, and offer integrity-checked PDF and retained-file downloads, including files owned by the Git document. They recheck authorization on each request and hide withdrawn, superseded, damaged, or no-longer-client-visible records. These records are not yet merged into the portal Documentation screen.
 
 ## Mermaid diagrams
 

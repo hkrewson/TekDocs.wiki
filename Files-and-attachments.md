@@ -28,7 +28,11 @@ in its v2 manifest; older v1 bundles remain verifiable. Publication, recovery,
 and full authority parity remain 0.9.7 gates. The supported backup/restore
 rehearsal verifies a Git-owned file's exact bytes and editable-bundle owner
 after an independent restore; broader publication and authority parity remain
-open. This is not an authority handoff.
+open. Repository publication evidence can now freeze a referenced Git-owned
+file and deliver its retained copy through an authorized client STATIC record,
+without a legacy document owner. The supported backup/restore rehearsal checks
+the released HTML, PDF and file after an independent restore, and refuses
+corrupted retained bytes. This is not an authority handoff.
 
 ## Supported files
 
