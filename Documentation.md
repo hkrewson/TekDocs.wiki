@@ -20,10 +20,11 @@ included fragments or attachments, Git history, or a backup.
 **Download editable bundle with referenced files** saves the same accepted
 Markdown snapshot plus every managed file linked from its current or reachable
 historical Markdown. The ZIP is bounded and refuses missing, archived, unclean,
-altered, or foreign-Workspace files. Its manifest lists file identities,
-owning documents, sizes, and checksums. This is unsanitized and may contain
-sensitive content. It excludes unsaved edits, database records, Git history,
-and unreferenced files; it is not a backup.
+altered, or foreign-Workspace files. Its v2 manifest distinguishes files owned
+by legacy documents from files owned by Git-backed documents, with stable
+owner IDs, sizes, and checksums. Older v1 bundles remain verifiable. The ZIP
+is unsanitized and may contain sensitive content. It excludes unsaved edits,
+database records, Git history, and unreferenced files; it is not a backup.
 
 An operator can check this ZIP offline with
 `python manage.py verify_repository_editable_bundle /path/to/editable.zip`.
