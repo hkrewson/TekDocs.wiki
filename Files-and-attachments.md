@@ -25,7 +25,10 @@ files from earlier Git revisions remain retained until historical-reference
 reconciliation can prove cleanup is safe.
 The editable bundle now includes referenced Git-owned files with a typed owner
 in its v2 manifest; older v1 bundles remain verifiable. Publication, recovery,
-and full authority parity remain 0.9.7 gates. This is not an authority handoff.
+and full authority parity remain 0.9.7 gates. The supported backup/restore
+rehearsal verifies a Git-owned file's exact bytes and editable-bundle owner
+after an independent restore; broader publication and authority parity remain
+open. This is not an authority handoff.
 
 ## Supported files
 
