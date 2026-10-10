@@ -7,8 +7,14 @@ staff API can now upload an ordinary attachment to an accepted, indexed Git
 document in its exact Workspace. It uses the same scanner and private storage
 as legacy uploads. Its authorized staff detail route now displays a file link
 only after checking retained bytes, and the private download repeats that check
-for full and ranged reads. The repository editor has no upload control yet;
-editable export, publication, recovery, and full authority parity remain 0.9.7
+for full and ranged reads. In **Repository content**, open a saved, indexed
+document and choose **Attach file to saved document**. TekDocs scans the file
+and adds a private-file Markdown link to the draft; choose **Save to Git** to
+make the link part of the document. New unsaved documents and fragments cannot
+receive files. If the upload is denied, existing Markdown edits remain intact.
+If a successful upload's draft link is discarded, the file remains retained;
+Git-only attachment cleanup and reconciliation are still pending.
+Editable export, publication, recovery, and full authority parity remain 0.9.7
 gates. This is not an authority handoff.
 
 ## Supported files
