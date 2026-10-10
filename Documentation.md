@@ -8,7 +8,9 @@ the retained bytes of each ordinary document attachment before reporting the
 copy in sync and its repository read matched. A missing or changed file blocks
 that match until repaired. Status also requires the copied Markdown to match
 the accepted Git revision byte-for-byte; legacy document reads and writes
-remain authoritative.
+remain authoritative. The same status separately flags template/enrollment,
+primary-file, field-key, and review-workflow state that still needs handoff
+parity, even if the Markdown copy is in sync.
 
 The separate staff-only **Repository content** editor works with canonical
 Git-backed Markdown documents and reusable fragments in the selected Workspace.
