@@ -212,7 +212,7 @@ A different MFA-enabled approver can mark the intact repository STATIC record re
 
 Staff can make a further, explicit client-delivery authorization for the active repository STATIC record. TekDocs rechecks the signed retained files and the current client visibility of referenced entities; withdrawal or supersession makes the authorization ineffective. Authorization alone does not create client access.
 
-An authorized repository STATIC record can now be read through exact-client portal API routes. The routes list current records, return retained sanitized HTML, and offer integrity-checked PDF and retained-file downloads, including files owned by the Git document. They recheck authorization on each request and hide withdrawn, superseded, damaged, or no-longer-client-visible records. These records are not yet merged into the portal Documentation screen.
+An authorized repository STATIC record can now be read through exact-client portal API routes. The routes list current records, return retained sanitized HTML, and offer integrity-checked PDF and retained-file downloads, including files owned by the Git document. They recheck authorization on each request and hide withdrawn, superseded, damaged, or no-longer-client-visible records. The client portal Documents page lists released Git-backed publications alongside legacy documents in separate groups, each with its own paging and retry state. Selecting a Git-backed publication still uses its separate, authorization-checked detail route; this does not merge the underlying publication workflows.
 
 ## Mermaid diagrams
 
