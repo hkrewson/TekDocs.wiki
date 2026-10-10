@@ -12,8 +12,17 @@ document and choose **Attach file to saved document**. TekDocs scans the file
 and adds a private-file Markdown link to the draft; choose **Save to Git** to
 make the link part of the document. New unsaved documents and fragments cannot
 receive files. If the upload is denied, existing Markdown edits remain intact.
-If a successful upload's draft link is discarded, the file remains retained;
-Git-only attachment cleanup and reconciliation are still pending.
+If a successful upload's draft link is discarded, the file remains retained.
+The saved document's **Files for this document** list can archive a file that
+has not been linked, but only while Git is still at the commit recorded when
+the file was uploaded and no later accepted commit exists. A saved link, an
+unsaved draft reference, indexing lag, or any later accepted Git commit
+prevents the archive action. The server checks this
+again when archiving. Archiving hides the file from the active list and private
+download, but keeps its bytes in managed storage and backup for recovery; it
+does not reclaim disk space. Older uploads without an upload-commit marker and
+files from earlier Git revisions remain retained until historical-reference
+reconciliation can prove cleanup is safe.
 Editable export, publication, recovery, and full authority parity remain 0.9.7
 gates. This is not an authority handoff.
 
