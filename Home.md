@@ -27,3 +27,6 @@ TekDocs is a self-hosted MSP documentation and inventory platform built around r
 - [Documentation composition](Documentation-Composition-Backlog)
 
 TekDocs is under active pre-1.0 development. Use tested backups, controlled access, and an explicit upgrade plan.
+
+
+See [Help and operations](Help-and-operations) for the complete task and operator guide index.
