@@ -10,10 +10,12 @@ scripts/generate-recovery-key.sh /separate/path/tekdocs-recovery.key
 
 Do not store the recovery key inside the deployment-secret directory or backup directory.
 
-## First update
+## Update to the approved release
+
+Install the reviewed updater revision as described in [Upgrade and rollback](Upgrade-and-rollback) before using `--release`. The frozen v0.9.8 application tag contains an older updater.
 
 ```bash
-scripts/update-production.sh \
+scripts/update-production.sh --release v0.9.8 \
   --backup-root /absolute/path/to/tekdocs-backups \
   --recovery-key /separate/path/tekdocs-recovery.key
 ```
@@ -21,20 +23,23 @@ scripts/update-production.sh \
 The paths are saved in the ignored `.tekdocs-update.env` file after the first complete configuration. Later updates can use:
 
 ```bash
-scripts/update-production.sh
+scripts/update-production.sh --release v0.9.8
 ```
 
 The update script:
 
 1. refuses a dirty Git working tree;
 2. creates an encrypted backup;
-3. fast-forwards the checked-out branch from its configured upstream;
-4. pulls the three GHCR images for the new commit;
+3. checks the release tag against its reviewed receipt and selects the tagged Compose files;
+4. pulls the three GHCR images for the approved application commit;
 5. verifies their source-revision labels and resolves immutable digests;
 6. stops application services at the migration boundary;
 7. applies migrations;
-8. starts the updated stack and verifies readiness;
-9. stores the deployed image digests only after the update passes.
+8. starts the updated stack and verifies readiness and running image identities;
+9. stores the deployed application commit and image digests only after the update passes.
+
+The tooling checkout stays unchanged. Omitting `--release` follows the configured
+upstream branch instead; it does not select the published release automatically.
 
 The encrypted backup includes PostgreSQL, managed files, deployment secrets,
 and complete local Git repository bundles. TekDocs checks the repository's

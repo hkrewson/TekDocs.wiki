@@ -9,7 +9,15 @@ reports `unknown argument: --release`; do not retry until the tooling is updated
 The release tag contains the frozen application, so checking out that tag alone
 may also select an older updater.
 
-With the updated tooling installed and existing backup paths configured, use
+The reviewed updater revision for this release is
+`b0fbced852e94f234610ffe13e5412e58be3a368`. From a clean existing checkout:
+
+```bash
+git fetch origin codex/assigned-organization-candidate &&
+git switch --detach b0fbced852e94f234610ffe13e5412e58be3a368
+```
+
+With that tooling installed and existing backup paths configured, use
 `scripts/update-production.sh --release v0.9.8`. Provide the usual backup-root and
 recovery-key options if they have not been saved. The updater creates its encrypted
 backup, fetches the exact tag, checks the reviewed release receipt, rejects a
@@ -38,4 +46,4 @@ See [Backup and recovery](Backup-and-recovery) and [Release record](Release-reco
 
 ## Reviewed source
 
-[Engineering reference](https://github.com/hkrewson/TekDocs/blob/05abb130625ae875c58253e309ba6821ee89ed66/README.md).
+[Engineering reference](https://github.com/hkrewson/TekDocs/blob/b0fbced852e94f234610ffe13e5412e58be3a368/planning/releases/0.9.8-production-update.md).

@@ -10,8 +10,8 @@ docker ps -a \
 
 Expected state:
 
-- `db`, `valkey`, `mailpit`, `clamav`, `backend`, `frontend`, `worker`, and `scheduler` are running;
-- `backend` and `frontend` are healthy;
+- `db`, `valkey`, `mailpit`, `clamav`, `backend`, `frontend`, `diagram-renderer`, `worker`, and `scheduler` are running;
+- `backend`, `frontend`, and `diagram-renderer` are healthy;
 - `migrate` exited with status `0`.
 
 Review migration output:
@@ -19,6 +19,15 @@ Review migration output:
 ```bash
 docker logs tekdocs-migrate-1
 ```
+
+## Image identity
+
+For a release-selected update, the updater must report that all running application
+services match the reviewed immutable image references. Backend, worker and scheduler
+share the approved backend image; frontend and diagram-renderer have separate images.
+Compare with the release receipt in `scripts/releases/v0.9.8.images`. A version label
+or healthy status alone does not establish image identity. See
+[Upgrade and rollback](Upgrade-and-rollback) for tooling versus application revisions.
 
 ## Internal route
 
@@ -56,20 +65,20 @@ After first-owner creation, it is:
 If an existing browser profile shows `Failed to fetch` while a private window works, clear site data and any registered service worker for the TekDocs domain, then reload.
 
 
-## Static asset delivery (0.9.8 candidate draft)
+## Static asset delivery (0.9.8)
 
-The candidate frontend negotiates gzip for public JavaScript and CSS build files
+The 0.9.8 frontend negotiates gzip for public JavaScript and CSS build files
 when the browser accepts it. These responses retain the long-lived hashed-file
 cache policy and security headers, and include `Vary: Accept-Encoding`. The entry
 HTML and API/authentication routes keep their existing delivery policy. This is
 an image-level improvement; no operator configuration change is required.
 
-Confirm against the deployed candidate image before publication. The constrained
+Confirm against the deployed release images. The constrained
 browser gate still requires shell readiness below eight seconds and editor
 readiness below twelve seconds; compression does not raise those limits.
 
 
-## Current release-gate composition (local draft)
+## Release validation scope
 
 The current `make release-gate` retains the supported minor-version upgrade
 matrix, file/diagram upgrade, encrypted recovery, repository-foundation acceptance,

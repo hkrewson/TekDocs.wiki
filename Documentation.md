@@ -193,7 +193,7 @@ Files are private and are not added automatically. Select each primary-file vers
 | Horizontal rules | A visible separator paragraph |
 | Task-list markers | Retained as text; not converted to Word form controls |
 | TekDocs entity and file references | Permission-resolved labels/links; no live TekDocs card behavior |
-| Mermaid | Canonical Mermaid source as text; no embedded browser-rendered SVG |
+| Mermaid | Deterministic PNG when rendering succeeds, plus title, description and canonical source; source fallback when unavailable |
 | Raw HTML, CSS, or MDX | Not executed or exported as active content |
 
 DOCX preserves document semantics, not exact browser typography or pagination. Microsoft Word and LibreOffice can open the file directly. To use Google Docs, upload the DOCX to Google Drive and open it with Google Docs; TekDocs does not connect to a Google account or create a live Google document. Review pagination, table widths, fonts, and page breaks after importing into any editor.

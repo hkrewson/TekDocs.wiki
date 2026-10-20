@@ -1,5 +1,18 @@
 # TekDocs Roadmap
 
+## Current release checkpoint — October 19, 2026
+
+The released application is **0.9.8**, commit
+`05abb130625ae875c58253e309ba6821ee89ed66`. Release images and signed provenance
+were verified, and the operator completed production deployment and document/asset
+smoke checks. See [Release record](Release-record) for scope and remaining limits.
+The legacy-to-Git authority handoff remains a separate decision.
+
+The dated entries below are historical implementation checkpoints. Their version
+numbers, “next” steps and local/unpublished labels describe those checkpoints, not
+the current release status. Use the repository's release-operations record for
+current validation and the engineering roadmap for subsequent work.
+
 TekDocs remains in active pre-1.0 development. Milestones are intentionally narrow; implementation, authorization, migration, browser, Docker, backup, and upgrade evidence must agree before a slice closes.
 
 ## Documentation composition

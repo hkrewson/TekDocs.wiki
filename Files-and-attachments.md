@@ -24,11 +24,9 @@ does not reclaim disk space. Older uploads without an upload-commit marker and
 files from earlier Git revisions remain retained until historical-reference
 reconciliation can prove cleanup is safe.
 The editable bundle now includes referenced Git-owned files with a typed owner
-in its v2 manifest; older v1 bundles remain verifiable. Publication, recovery,
-and full authority parity remain 0.9.7 gates. The supported backup/restore
+in its v2 manifest; older v1 bundles remain verifiable. Full legacy-to-Git authority parity remains a separate handoff requirement. The supported backup/restore
 rehearsal verifies a Git-owned file's exact bytes and editable-bundle owner
-after an independent restore; broader publication and authority parity remain
-open. Repository publication evidence can now freeze a referenced Git-owned
+after an independent restore; full authority parity remains open. Repository publication evidence can now freeze a referenced Git-owned
 file and deliver its retained copy through an authorized client STATIC record,
 without a legacy document owner. The supported backup/restore rehearsal checks
 the released HTML, PDF and file after an independent restore, and refuses
