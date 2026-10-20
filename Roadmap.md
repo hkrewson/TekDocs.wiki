@@ -52,6 +52,16 @@ See [Documentation composition backlog](Documentation-Composition-Backlog) for t
 | `0.8.41` | Complete — truthful Overview and navigation, Workspace file and certificate views, supplier-catalog discovery, document deep links, and permission-filtered global search. |
 | `0.8.42` | Complete — document ownership and health, reminders and activity, full-content faceted search, collections and tags, and assigned review decisions. |
 
-## Public beta
+## Version 1 transition
 
-`0.9.0` begins feature freeze and public-beta stabilization: production install and update evidence, upgrade and recovery rehearsal, performance, accessibility, operator documentation, and resolution of release-blocking findings. A human third-party security review remains required before 1.0.
+`0.9.0` closed the prior database-first milestone and established the migration baseline. The `0.9.x` series is moving authored Markdown and portable metadata into managed local Git repositories while PostgreSQL retains permissions, workflows, publications, audit, and operational records.
+
+| Checkpoint | Scope |
+|---|---|
+| `0.9.1`–`0.9.5` | Local workspace repositories, portable content profile and index, reusable fragments, operational context, and managed repository authoring. The legacy database editor remains separate. |
+| `0.9.6` | Local acceptance passed for read-only legacy inventory, deterministic first-wave copy with explicit deferrals, reader-scoped shadow parity, retry, and guarded rollback. Legacy reads and writes remain authoritative. See [Imports and migration](Imports-and-migration). This checkpoint is not a production deployment or authority handoff. |
+| `0.9.7` | Planned: publication and file parity, exports and portal behavior, repository-inclusive encrypted recovery, and authority-transition readiness after dependent paths pass. |
+| `0.9.8` | Planned: interface, technician, security, browser, accessibility, performance, image, upgrade, and recovery acceptance. |
+| `1.0.0` | Planned: freeze supported repository/frontmatter and Git revision contracts, migration path, and compatibility boundary. |
+
+TekDocs has not had an independent human security assessment. The final candidate still requires its stated automated security and operational acceptance; this roadmap does not claim deployment or independent certification.

@@ -51,6 +51,8 @@ It also checks that every historical Markdown file required by includes,
 template sources or copy provenance is present, and that no unrelated historical
 file is claimed as a dependency.
 
+The `0.9.6` legacy-document [copy procedure](Imports-and-migration) creates a managed-Git copy only for eligible documents. It does not switch the existing editor, reads, review workflow, or publications to Git authority.
+
 ## Create and edit
 
 1. Open **Documentation** in the MSP or client workspace.
