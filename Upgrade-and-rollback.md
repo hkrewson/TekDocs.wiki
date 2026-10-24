@@ -4,27 +4,23 @@ Read the target release's notes and retain the current checkout, deployment conf
 
 ## Select the published release
 
-First install a tooling revision that supports release selection. An older updater
-reports `unknown argument: --release`; do not retry until the tooling is updated.
-The release tag contains the frozen application, so checking out that tag alone
-may also select an older updater.
-
-The reviewed updater revision for this release is
-`b0fbced852e94f234610ffe13e5412e58be3a368`. From a clean existing checkout:
+The published v0.9.12 tag includes the updater that retrieves CI-delivered
+receipts. Install it once from a clean existing checkout:
 
 ```bash
-git fetch origin codex/assigned-organization-candidate &&
-git switch --detach b0fbced852e94f234610ffe13e5412e58be3a368
+git fetch origin tag v0.9.12
+git switch --detach v0.9.12
+scripts/update-production.sh --release v0.9.12
 ```
 
-With that tooling installed and existing backup paths configured, use
-`scripts/update-production.sh --release v0.9.8`. Provide the usual backup-root and
-recovery-key options if they have not been saved. The updater creates its encrypted
-backup, fetches the exact tag, checks the reviewed release receipt, rejects a
-backward update, and pulls all three commit-addressed images. Tag/source/version,
-image labels or digest mismatches stop before migration. After migration and public
-readiness, backend, worker, scheduler, frontend and diagram-renderer must use the
-expected immutable references before success is recorded.
+Provide the usual backup-root and recovery-key options if they have not been
+saved. CI publishes a companion receipt tag automatically after verifying all
+four images and their signed provenance/SBOMs. The updater retrieves that receipt,
+checks the application tag and source revision, rejects backward updates, creates
+an encrypted backup and deploys immutable image digests. Backend, workers,
+frontend, diagram renderer and Mailpit must pass the applicable identity and
+readiness checks before success is recorded. No manual receipt commit, upstream
+branch repair or Compose edit is required.
 
 Release Compose files are read from a temporary snapshot with the existing Compose
 project directory, preserving project volumes and deployment configuration. The
@@ -46,4 +42,4 @@ See [Backup and recovery](Backup-and-recovery) and [Release record](Release-reco
 
 ## Reviewed source
 
-[Engineering reference](https://github.com/hkrewson/TekDocs/blob/b0fbced852e94f234610ffe13e5412e58be3a368/planning/releases/0.9.8-production-update.md).
+[Engineering reference](https://github.com/hkrewson/TekDocs/blob/v0.9.12/planning/releases/ci-release-delivery.md).

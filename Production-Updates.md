@@ -12,10 +12,10 @@ Do not store the recovery key inside the deployment-secret directory or backup d
 
 ## Update to the approved release
 
-Install the reviewed updater revision as described in [Upgrade and rollback](Upgrade-and-rollback) before using `--release`. The frozen v0.9.8 application tag contains an older updater.
+Install the reviewed updater revision as described in [Upgrade and rollback](Upgrade-and-rollback) before using `--release`. The published v0.9.12 tag includes the current updater and automatic receipt retrieval.
 
 ```bash
-scripts/update-production.sh --release v0.9.8 \
+scripts/update-production.sh --release v0.9.12 \
   --backup-root /absolute/path/to/tekdocs-backups \
   --recovery-key /separate/path/tekdocs-recovery.key
 ```
@@ -23,7 +23,7 @@ scripts/update-production.sh --release v0.9.8 \
 The paths are saved in the ignored `.tekdocs-update.env` file after the first complete configuration. Later updates can use:
 
 ```bash
-scripts/update-production.sh --release v0.9.8
+scripts/update-production.sh --release v0.9.12
 ```
 
 The update script:
@@ -31,7 +31,7 @@ The update script:
 1. refuses a dirty Git working tree;
 2. creates an encrypted backup;
 3. checks the release tag against its reviewed receipt and selects the tagged Compose files;
-4. pulls the three GHCR images for the approved application commit;
+4. pulls the four GHCR images (backend, frontend, renderer and patched Mailpit) for the approved application commit;
 5. verifies their source-revision labels and resolves immutable digests;
 6. stops application services at the migration boundary;
 7. applies migrations;
@@ -79,3 +79,19 @@ repository, with neither Workspace's document appearing in the other. This
 does not replace permission or production cutover validation.
 
 Use `--skip-backup` only after creating and verifying a separate VM or volume snapshot.
+
+## Automatic receipts for future releases
+
+After installing the updater described in the
+[single-push delivery contract](https://github.com/hkrewson/TekDocs/blob/v0.9.12/planning/releases/ci-release-delivery.md),
+new-version releases on main include their update receipt automatically. CI must
+pass validation, build and scan four images, verify their signed provenance and
+SBOMs, and publish the application and receipt tags together. A failed pipeline
+is not a completed release. The v0.9.12 release completed this workflow successfully.
+
+Select the published version explicitly with `--release vMAJOR.MINOR.PATCH`. The
+updater fetches its receipt without changing your checkout, including when the
+checkout is detached. Saved backup settings still apply. No manual receipt
+commit, upstream-branch repair or Compose edit is part of this update path.
+Historical local receipts remain supported. Production deployment is still an
+operator action.
