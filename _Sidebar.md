@@ -12,6 +12,7 @@
 - [Imports and migration](Imports-and-migration)
 - [Documentation](Documentation)
   - [Files and attachments](Files-and-attachments)
+  - [Git-native monitored sources](Git-native-monitored-sources)
 - [Reminders and activity](Audit-and-activity)
 - [Roadmap](Roadmap)
 - [Documentation composition](Documentation-Composition-Backlog)
