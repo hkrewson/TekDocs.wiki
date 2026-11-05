@@ -10,12 +10,19 @@ scripts/generate-recovery-key.sh /separate/path/tekdocs-recovery.key
 
 Do not store the recovery key inside the deployment-secret directory or backup directory.
 
-## Update to the approved release
+## Find and select a release
 
-Install the reviewed updater revision as described in [Upgrade and rollback](Upgrade-and-rollback) before using `--release`. The published v0.9.12 tag includes the current updater and automatic receipt retrieval.
+Install the reviewed updater revision as described in [Upgrade and rollback](Upgrade-and-rollback). Check the recorded deployment and newest published stable release without changing services:
 
 ```bash
-scripts/update-production.sh --release v0.9.12 \
+scripts/update-production.sh --check
+scripts/update-production.sh --list-releases
+```
+
+Choose the newest listed release explicitly with `--latest`, or pin a version with `--release`:
+
+```bash
+scripts/update-production.sh --latest \
   --backup-root /absolute/path/to/tekdocs-backups \
   --recovery-key /separate/path/tekdocs-recovery.key
 ```
@@ -23,7 +30,9 @@ scripts/update-production.sh --release v0.9.12 \
 The paths are saved in the ignored `.tekdocs-update.env` file after the first complete configuration. Later updates can use:
 
 ```bash
-scripts/update-production.sh --release v0.9.12
+scripts/update-production.sh --latest
+# Or retain an exact version:
+scripts/update-production.sh --release vMAJOR.MINOR.PATCH
 ```
 
 The update script:
@@ -38,8 +47,10 @@ The update script:
 8. starts the updated stack and verifies readiness and running image identities;
 9. stores the deployed application commit and image digests only after the update passes.
 
-The tooling checkout stays unchanged. Omitting `--release` follows the configured
-upstream branch instead; it does not select the published release automatically.
+The tooling checkout stays unchanged. `--latest` is explicit; invoking the script
+without arguments only shows the common commands. The advanced legacy branch path
+uses `--upstream`. Older invocations that supply update options without a selector
+still follow upstream with a deprecation warning.
 
 The encrypted backup includes PostgreSQL, managed files, deployment secrets,
 and complete local Git repository bundles. TekDocs checks the repository's
@@ -89,9 +100,35 @@ pass validation, build and scan four images, verify their signed provenance and
 SBOMs, and publish the application and receipt tags together. A failed pipeline
 is not a completed release. The v0.9.12 release completed this workflow successfully.
 
-Select the published version explicitly with `--release vMAJOR.MINOR.PATCH`. The
-updater fetches its receipt without changing your checkout, including when the
-checkout is detached. Saved backup settings still apply. No manual receipt
+Select the newest published stable version with explicit `--latest`, or select a
+specific version with `--release vMAJOR.MINOR.PATCH`. The updater fetches its
+receipt without changing your checkout, including when the checkout is detached.
+Saved backup settings still apply. No manual receipt
 commit, upstream-branch repair or Compose edit is part of this update path.
 Historical local receipts remain supported. Production deployment is still an
 operator action.
+
+## Scheduled production window
+
+Production checks for the newest verified release each Sunday at 03:30 in the
+host's `America/Chicago` timezone. The user crontab runs the same reviewed
+`--latest` command under `flock`, so a second update cannot overlap a run that is
+still active. Output is retained in `.tekdocs-production-update.log` in the
+production checkout.
+
+The scheduled check does not build images and does not follow the moving head of
+`main`. CI builds and publishes immutable release images first. The updater then
+validates the newest application tag and receipt. If its application commit is
+already recorded in `.env`, it exits successfully before backup or Docker
+activity. If no newer release has been published, production is unchanged.
+
+Inspect or temporarily disable the window with:
+
+```bash
+crontab -l
+crontab -e
+```
+
+Do not replace the release selector with a branch pull. A failed scheduled run
+must remain failed for operator review; it must not fall back to an older or
+unverified image.
