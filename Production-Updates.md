@@ -108,6 +108,12 @@ commit, upstream-branch repair or Compose edit is part of this update path.
 Historical local receipts remain supported. Production deployment is still an
 operator action.
 
+For releases after v0.9.19, the application tag also carries a short reviewed
+summary and an explicit `Breaking changes:` line. This is a catalog aid only.
+The updater peels the tag to the exact application commit and continues to trust
+the companion receipt and immutable image digests for deployment. Historical
+lightweight tags remain valid and are never rewritten merely to add a summary.
+
 ## Scheduled production window
 
 Production checks for the newest verified release each Sunday at 03:30 in the
