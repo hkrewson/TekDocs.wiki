@@ -118,9 +118,12 @@ lightweight tags remain valid and are never rewritten merely to add a summary.
 
 Production checks for the newest verified release each Sunday at 03:30 in the
 host's `America/Chicago` timezone. The user crontab runs the same reviewed
-`--latest` command under `flock`, so a second update cannot overlap a run that is
-still active. Output is retained in `.tekdocs-production-update.log` in the
-production checkout.
+`--latest` command under `flock` with
+`TEKDOCS_MINIMUM_RELEASE_AGE_HOURS=48`, so a second update cannot overlap a run
+that is still active and a newly published release receives at least 48 hours of
+soak time. Output is retained in `.tekdocs-production-update.log` in the
+production checkout. A release that is still too new is skipped without backup
+or Docker activity; the updater never falls back to an older version.
 
 The scheduled check does not build images and does not follow the moving head of
 `main`. CI builds and publishes immutable release images first. The updater then
