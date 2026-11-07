@@ -8,7 +8,7 @@ Browser sessions use CSRF protection. API tokens have separate scope and route r
 
 Deployment keys and provider credentials require protected custody. TekDocs stores customer credential references rather than customer secret values. A host or database administrator remains trusted; application isolation is not protection against that administrator.
 
-The published v0.9.19 candidate retained an inline-style CSP compatibility allowance and omitted COEP under a release-bounded risk decision. Post-release phase 1 removes TekDocs-owned inline styling and raw diagram DOM injection, and adds `Cross-Origin-Embedder-Policy: require-corp`. Sanitized Mermaid diagrams render as image resources. The header-level CSP allowance remains temporarily because Mermaid, Milkdown and Cytoscape create runtime styles; those paths must be isolated before `unsafe-inline` can be removed. Exact-source hosted browser, routing and passive security checks must pass before COEP becomes a release claim. TekDocs still does not claim full cross-origin isolation because COOP is not part of this slice.
+The published v0.9.19 candidate retained an inline-style CSP compatibility allowance and omitted COEP under a release-bounded risk decision. Post-release phase 1 removed TekDocs-owned inline styling and raw diagram DOM injection, and added `Cross-Origin-Embedder-Policy: require-corp`. Phase 2 moves Mermaid previews behind the isolated renderer boundary, replaces Cytoscape's injected container rule with checked application CSS, and enforces `style-src 'self'` without `unsafe-inline`. Sanitized Mermaid diagrams render only as image resources in the browser. Exact-source hosted browser, routing and passive security checks must pass before the CSP and COEP findings are closed. TekDocs still does not claim full cross-origin isolation because COOP is not part of this slice.
 
 Offline HTML exports use a separate sandbox policy and may retain inline export styling; that policy does not apply to the interactive application. No independent human assessment, penetration test or compliance certification is claimed.
 
@@ -16,4 +16,4 @@ See [Account security](Account-security), [Roles and permissions](Roles-and-perm
 
 ## Reviewed source
 
-[Engineering reference](https://github.com/hkrewson/TekDocs/blob/05abb130625ae875c58253e309ba6821ee89ed66/README.md).
+[Engineering reference](https://github.com/hkrewson/TekDocs/blob/ce38a7a756d8b5081f991774c14b65533988aad9/README.md).
