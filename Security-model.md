@@ -18,6 +18,15 @@ The published v0.9.19 candidate retained an inline-style CSP compatibility allow
 
 Offline HTML exports use a separate sandbox policy and may retain inline export styling; that policy does not apply to the interactive application. No independent human assessment, penetration test or compliance certification is claimed.
 
+API exception boundaries do not use caught implementation exceptions as public
+message text. Fixed operation-specific details preserve established validation
+and conflict statuses while keeping database diagnostics, model-validation
+internals and service errors on the server side. The first pre-1.0 hardening
+slice covers data flows, network and asset records, content indexing, invoices,
+service rates, stock, and repository publication evidence. The remaining
+shipped-code CodeQL alerts stay open for handler-by-handler review; this policy
+does not treat a domain exception as safe merely because it has a custom type.
+
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
 ## Reviewed source
