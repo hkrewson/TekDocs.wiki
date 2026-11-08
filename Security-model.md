@@ -8,6 +8,12 @@ Browser sessions use CSRF protection. API tokens have separate scope and route r
 
 Deployment keys and provider credentials require protected custody. TekDocs stores customer credential references rather than customer secret values. A host or database administrator remains trusted; application isolation is not protection against that administrator.
 
+## Provider observation minimization
+
+Supported integration providers convert remote records into an explicit, allowlisted safe projection before TekDocs retains them. Observation schema v2 derives its deterministic fingerprint only from that projection; excluded provider fields such as credentials, private notes and unsupported metadata cannot influence the retained digest. The shared provider-page validator rejects a fingerprint that does not match the supplied projection before persistence. Stable identity keys used for Microsoft Graph permission scopes and NinjaOne software records remain separate from observation fingerprints so this change does not relink existing provider objects. Historical schema v1 observations remain readable, while new and retired observations follow the v2 projection-only contract.
+
+CodeQL continues to analyze shipped Python and JavaScript/TypeScript with the extended security and quality suites. Test modules, browser rehearsals and isolated operator fixtures are excluded from product alert inventory. This source scoping does not dismiss shipped-code findings: the remaining stack-trace-exposure queue requires a separate API error-contract review before 1.0.
+
 The published v0.9.19 candidate retained an inline-style CSP compatibility allowance and omitted COEP under a release-bounded risk decision. Post-release phase 1 removed TekDocs-owned inline styling and raw diagram DOM injection, and added `Cross-Origin-Embedder-Policy: require-corp`. Phase 2 moves Mermaid previews behind the isolated renderer boundary, replaces Cytoscape's injected container rule with checked application CSS, disables Milkdown's optional inline-style cursor helpers, and enforces `style-src 'self'` without `unsafe-inline`. Sanitized Mermaid diagrams render only as image resources in the browser. CSP diagnostics identify WebKit's blocked transient `text-overflow:inherit` editor attempts without permitting them or leaving inline styles in the document. Exact-source Build, CodeQL, all five browser configurations, upgrades, recovery and passive DAST passed for `286e84a3`; the inline-style CSP and missing-COEP findings were retired on November 8, 2026. TekDocs still does not claim full cross-origin isolation because COOP is not part of this slice, and ZAP continues to report that distinct missing-COOP warning.
 
 Offline HTML exports use a separate sandbox policy and may retain inline export styling; that policy does not apply to the interactive application. No independent human assessment, penetration test or compliance certification is claimed.
@@ -16,4 +22,4 @@ See [Account security](Account-security), [Roles and permissions](Roles-and-perm
 
 ## Reviewed source
 
-[Engineering reference](https://github.com/hkrewson/TekDocs/blob/286e84a309098dae19c50fc45511dcf3bf39678b/README.md).
+[Engineering reference](https://github.com/hkrewson/TekDocs/blob/51fb2cf9bc08a557f74fcf4a5ddc760451e993f4/planning/codeql-alert-triage.md).
