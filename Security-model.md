@@ -32,9 +32,13 @@ stack-trace results for handler-by-handler review. The next slice covers all
 twelve document-view paths: document operations, composition, export and static
 publication errors carry an explicit public detail through reviewed taxonomy,
 content-key and diagram-renderer wrappers. Unexpected renderer exceptions are
-not translated into client-visible conflict text. Hosted exact-source validation
-is pending, so these twelve paths are not yet counted closed. This policy does
-not treat a domain exception as safe merely because it has a custom type.
+not translated into client-visible conflict text. Exact-source CodeQL closed all
+twelve paths, leaving 85. The inventory-handler follow-up covers the next nine:
+inventory, asset-CSV and software-inventory exceptions carry explicit public
+details, framework model diagnostics receive fixed explanations, and CSV row
+wrappers propagate only nested public details. Hosted exact-source validation is
+pending, so these nine paths are not yet counted closed. This policy does not
+treat a domain exception as safe merely because it has a custom type.
 
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
