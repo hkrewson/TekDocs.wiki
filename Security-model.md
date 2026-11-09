@@ -40,11 +40,16 @@ wrappers propagate only nested public details. Exact-source CodeQL closed all
 nine paths, leaving 76. The catalog-handler follow-up covers the next eight:
 catalog errors carry explicit public details, stale revision conflicts retain
 their fixed 409 response and current-revision payload, and database conflicts
-keep fixed text. Hosted exact-source validation is pending, so these eight paths
-are not yet counted closed. GitHub's larger open-alert total also includes other
-CodeQL rules and 127 alerts retained from the retired Build analysis
-configuration. This policy does not treat a domain exception as safe merely
-because it has a custom type.
+keep fixed text. Exact-source CodeQL closed all eight and reduced the current
+queue from 76 to 68; the accompanying Build rerun remains incomplete because an
+unrelated template-migration shard reached its runner time limit. The software
+inventory follow-up covers the next seven paths: workspace ownership and
+software installation/license handlers now use the existing explicit public
+detail contract while preserving controlled seat and license refusals. Local
+boundary regressions pass; exact-source hosted confirmation remains required.
+GitHub's larger open-alert total also includes other CodeQL rules and 127 alerts
+retained from the retired Build analysis configuration. This policy does not
+treat a domain exception as safe merely because it has a custom type.
 
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
