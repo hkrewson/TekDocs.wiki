@@ -27,9 +27,9 @@ service rates, stock, and repository publication evidence. Exact-source CodeQL
 closed all 19 selected paths. The follow-up gives invoice and stock domain errors
 an explicit public-detail contract while translating framework validation to
 fixed text; established invoice-state and on-hand-quantity explanations remain
-available. The remaining shipped-code results stay open for handler-by-handler
-review; this policy does not treat a domain exception as safe merely because it
-has a custom type.
+available. Exact-source CodeQL closed all fifteen follow-up paths, leaving 97
+stack-trace results for handler-by-handler review. This policy does not treat a
+domain exception as safe merely because it has a custom type.
 
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
