@@ -36,9 +36,15 @@ not translated into client-visible conflict text. Exact-source CodeQL closed all
 twelve paths, leaving 85. The inventory-handler follow-up covers the next nine:
 inventory, asset-CSV and software-inventory exceptions carry explicit public
 details, framework model diagnostics receive fixed explanations, and CSV row
-wrappers propagate only nested public details. Hosted exact-source validation is
-pending, so these nine paths are not yet counted closed. This policy does not
-treat a domain exception as safe merely because it has a custom type.
+wrappers propagate only nested public details. Exact-source CodeQL closed all
+nine paths, leaving 76. The catalog-handler follow-up covers the next eight:
+catalog errors carry explicit public details, stale revision conflicts retain
+their fixed 409 response and current-revision payload, and database conflicts
+keep fixed text. Hosted exact-source validation is pending, so these eight paths
+are not yet counted closed. GitHub's larger open-alert total also includes other
+CodeQL rules and 127 alerts retained from the retired Build analysis
+configuration. This policy does not treat a domain exception as safe merely
+because it has a custom type.
 
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
