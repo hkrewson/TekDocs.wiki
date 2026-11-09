@@ -28,8 +28,13 @@ closed all 19 selected paths. The follow-up gives invoice and stock domain error
 an explicit public-detail contract while translating framework validation to
 fixed text; established invoice-state and on-hand-quantity explanations remain
 available. Exact-source CodeQL closed all fifteen follow-up paths, leaving 97
-stack-trace results for handler-by-handler review. This policy does not treat a
-domain exception as safe merely because it has a custom type.
+stack-trace results for handler-by-handler review. The next slice covers all
+twelve document-view paths: document operations, composition, export and static
+publication errors carry an explicit public detail through reviewed taxonomy,
+content-key and diagram-renderer wrappers. Unexpected renderer exceptions are
+not translated into client-visible conflict text. Hosted exact-source validation
+is pending, so these twelve paths are not yet counted closed. This policy does
+not treat a domain exception as safe merely because it has a custom type.
 
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
