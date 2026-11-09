@@ -23,9 +23,13 @@ message text. Fixed operation-specific details preserve established validation
 and conflict statuses while keeping database diagnostics, model-validation
 internals and service errors on the server side. The first pre-1.0 hardening
 slice covers data flows, network and asset records, content indexing, invoices,
-service rates, stock, and repository publication evidence. The remaining
-shipped-code CodeQL alerts stay open for handler-by-handler review; this policy
-does not treat a domain exception as safe merely because it has a custom type.
+service rates, stock, and repository publication evidence. Exact-source CodeQL
+closed all 19 selected paths. The follow-up gives invoice and stock domain errors
+an explicit public-detail contract while translating framework validation to
+fixed text; established invoice-state and on-hand-quantity explanations remain
+available. The remaining shipped-code results stay open for handler-by-handler
+review; this policy does not treat a domain exception as safe merely because it
+has a custom type.
 
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
