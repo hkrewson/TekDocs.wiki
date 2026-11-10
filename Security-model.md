@@ -45,11 +45,16 @@ queue from 76 to 68; the accompanying Build rerun remains incomplete because an
 unrelated template-migration shard reached its runner time limit. The software
 inventory follow-up covers the next seven paths: workspace ownership and
 software installation/license handlers now use the existing explicit public
-detail contract while preserving controlled seat and license refusals. Local
-boundary regressions pass; exact-source hosted confirmation remains required.
-GitHub's larger open-alert total also includes other CodeQL rules and 127 alerts
-retained from the retired Build analysis configuration. This policy does not
-treat a domain exception as safe merely because it has a custom type.
+detail contract while preserving controlled seat and license refusals.
+Exact-source Build and CodeQL passed and reduced the current queue from 68 to
+61. The commercial follow-up covers the next seven paths: workspace ownership
+and contract/cost mutation handlers use explicit public details, model
+validation receives a fixed explanation, and controlled provider, circuit and
+cost refusals retain their established messages. Local boundary regressions
+pass; exact-source hosted confirmation remains required. GitHub's larger
+open-alert total also includes other CodeQL rules and 127 alerts retained from
+the retired Build analysis configuration. This policy does not treat a domain
+exception as safe merely because it has a custom type.
 
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
