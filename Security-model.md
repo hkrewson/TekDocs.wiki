@@ -56,8 +56,13 @@ incomplete because an unrelated PostgreSQL shard was cancelled. The repository-
 publication workflow follow-up covers the next five paths: package creation,
 package approval, STATIC creation, release/withdrawal control, and delivery
 authorization use explicit public details through a fixed-shape 409 translator.
-Private-diagnostic injection and bounded-message controls pass locally; exact-
-source hosted confirmation remains required. GitHub's larger
+Exact-source Build and CodeQL passed and reduced the current queue from 54 to
+49. The content-authoring follow-up covers the next four paths: authoring input,
+primary-file history and append, and repository export conflicts use explicit
+public details through fixed 400/409 translators. Established authoring and
+export messages plus structured compare-and-swap conflict payloads remain
+unchanged. Private-diagnostic injection and bounded-message controls pass
+locally; exact-source hosted confirmation remains required. GitHub's larger
 open-alert total also includes other CodeQL rules and 127 alerts retained from
 the retired Build analysis configuration. This policy does not treat a domain
 exception as safe merely because it has a custom type.
