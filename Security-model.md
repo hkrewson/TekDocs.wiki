@@ -50,8 +50,14 @@ Exact-source Build and CodeQL passed and reduced the current queue from 68 to
 61. The commercial follow-up covers the next seven paths: workspace ownership
 and contract/cost mutation handlers use explicit public details, model
 validation receives a fixed explanation, and controlled provider, circuit and
-cost refusals retain their established messages. Local boundary regressions
-pass; exact-source hosted confirmation remains required. GitHub's larger
+cost refusals retain their established messages. Exact-source CodeQL closed all
+seven and reduced the current queue from 61 to 54; the accompanying Build remains
+incomplete because an unrelated PostgreSQL shard was cancelled. The repository-
+publication workflow follow-up covers the next five paths: package creation,
+package approval, STATIC creation, release/withdrawal control, and delivery
+authorization use explicit public details through a fixed-shape 409 translator.
+Private-diagnostic injection and bounded-message controls pass locally; exact-
+source hosted confirmation remains required. GitHub's larger
 open-alert total also includes other CodeQL rules and 127 alerts retained from
 the retired Build analysis configuration. This policy does not treat a domain
 exception as safe merely because it has a custom type.
