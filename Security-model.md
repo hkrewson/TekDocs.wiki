@@ -66,10 +66,16 @@ from 49 to 45. The network-endpoint follow-up covers the next four paths:
 workspace ownership and interface, IP and MAC assignment conflicts use explicit
 public details, preserving established 403/409 behavior and actionable reload
 guidance. Private-diagnostic injection and network translation controls pass
-locally; exact-source hosted confirmation remains required. GitHub's larger
-open-alert total also includes other CodeQL rules and 127 alerts retained from
-the retired Build analysis configuration. This policy does not treat a domain
-exception as safe merely because it has a custom type.
+locally; exact-source Build and CodeQL passed and reduced the current queue from
+45 to 41. The network-inventory follow-up covers the next three paths: workspace
+ownership, ordinary inventory validation and hardware-binding conflicts expose
+only explicit public details while preserving established 403/400/409 behavior,
+placement guidance and actionable reload text. Private-diagnostic injection and
+the combined boundary suites pass locally; exact-source hosted confirmation
+remains required. GitHub's larger open-alert total also includes other CodeQL
+rules and 127 alerts retained from the retired Build analysis configuration.
+This policy does not treat a domain exception as safe merely because it has a
+custom type.
 
 See [Account security](Account-security), [Roles and permissions](Roles-and-permissions) and [Release record](Release-record).
 
