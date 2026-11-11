@@ -61,7 +61,11 @@ Exact-source Build and CodeQL passed and reduced the current queue from 54 to
 primary-file history and append, and repository export conflicts use explicit
 public details through fixed 400/409 translators. Established authoring and
 export messages plus structured compare-and-swap conflict payloads remain
-unchanged. Private-diagnostic injection and bounded-message controls pass
+unchanged. Exact-source Build and CodeQL passed and reduced the current queue
+from 49 to 45. The network-endpoint follow-up covers the next four paths:
+workspace ownership and interface, IP and MAC assignment conflicts use explicit
+public details, preserving established 403/409 behavior and actionable reload
+guidance. Private-diagnostic injection and network translation controls pass
 locally; exact-source hosted confirmation remains required. GitHub's larger
 open-alert total also includes other CodeQL rules and 127 alerts retained from
 the retired Build analysis configuration. This policy does not treat a domain
