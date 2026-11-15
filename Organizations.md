@@ -4,7 +4,14 @@ Organizations represent clients, vendors, manufacturers and partners. Their clas
 
 ## Maintain an organization
 
-Create the organization through the available administration workflow, choose its classification, and review its identity before adding related people, sites or inventory. Open its workspace to work with its records. Use the organization's existing record when it already exists; a duplicate name does not merge history.
+Open **Clients → Organizations**. Search remains visible; the Filters menu narrows
+the list by organization type. Select the organization name to review its record.
+**Open workspace** begins work in that organization, while **Edit details** changes
+its identity. Billing, fields, and archive are in **More**.
+
+Create the organization, choose its classification, and review its identity
+before adding related people, sites or inventory. Use the existing record when it
+already exists; a duplicate name does not merge history.
 
 Organization assignment and role permissions are separate. Giving a staff member a role does not necessarily assign them to every client. Review assignment changes explicitly and verify access with the intended user.
 

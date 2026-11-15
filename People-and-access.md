@@ -2,6 +2,11 @@
 
 People records describe MSP staff and organization contacts. A contact record is not automatically a sign-in account, and being named on a record does not grant access.
 
+Open **Clients → People** in the workspace that owns the person. Search checks
+the person fields, Filters narrows one selected field, and Columns changes the
+visible table fields. Select a name to review the complete record. Editing is the
+primary record action; archive is in **More** and requires confirmation.
+
 ## Give someone access
 
 Use the authorized invitation workflow for an account. Review the person's role, workspace scope and organization assignments before sending an invitation. Check that mail delivery works. If an invitation is wrong or no longer needed, revoke it; if delivery failed, correct the delivery problem before resending.
