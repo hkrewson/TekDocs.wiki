@@ -2,6 +2,9 @@
 
 The recycle and archive workflows preserve record lifecycle context while controlling what is available for ordinary work. Available actions depend on the record type and your permissions.
 
+Open **Manage**, then **Recycle bin**. It is an administrative recovery surface,
+not compliance evidence, so it is not part of Assurance.
+
 ## Recover a record
 
 Confirm the active workspace and locate the archived item. Review its identity and related records before using an available restore action. If a relationship or required parent is unavailable, resolve that through the supported workflow rather than recreating inconsistent links.

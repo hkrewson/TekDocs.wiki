@@ -4,17 +4,19 @@ Start with the page for your task. Available actions depend on your role and wor
 
 The application uses seven task hubs:
 
-- **Home:** overview, reminders, and activity
+- **Home:** overview and work needing attention
 - **Clients:** organizations, people, and sites
-- **Knowledge:** documentation and files
+- **Knowledge:** documents and files
 - **Operations:** assets, licenses, networks, domains, certificates, and credential references
 - **Business:** services, vendors, products, invoices, and stock
-- **Assurance:** compliance and the recycle bin
-- **Manage:** integrations, custom fields, and taxonomies
+- **Assurance:** compliance
+- **Manage:** integrations, data model, and the recycle bin
 
-Each hub opens its first authorized page and shows a local page navigation row.
-On small screens, use the labeled section selector. Account and administrative
-pages are in the account menu.
+Each hub opens its first authorized page. The active hub expands its available
+destinations in the sidebar; the same hierarchy is in the mobile navigation
+drawer. Personal settings and permission-aware administration are in the account
+menu. Activity is available through System status, and the complete reminder
+agenda is linked from the Home work queue.
 
 - [Home](Home)
 - [Roadmap](Roadmap)

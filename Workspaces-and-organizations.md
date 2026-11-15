@@ -5,8 +5,9 @@ Choose the workspace that owns the work before opening a record. The MSP workspa
 The primary navigation has seven stable task hubs: **Home**, **Clients**,
 **Knowledge**, **Operations**, **Business**, **Assurance**, and **Manage**. Opening a
 hub takes you to its first page available in the active workspace. The local
-navigation across the top lists the other available pages in that hub; on a small
-screen it becomes a labeled section selector.
+destinations for the active hub expand directly in the sidebar. On a small screen
+the same destinations appear in the navigation drawer rather than a second page
+selector.
 
 Personal settings and permission-controlled administration, including staff,
 access control, notification delivery, and system status, are in the account

@@ -76,11 +76,13 @@ renewed nor expanded.
 
 # Documentation
 
-Open **Knowledge**, then **Documentation**. The local views are **Documents**,
-**Templates**, **Repository**, and **Content health**. Search remains visible and
-category, type, collection, tag, and health choices are collected in one Filters
-menu. **New document** is the primary collection action; import and repository
-operations remain available as secondary tools.
+Open **Knowledge**, then **Documents**. **Documents** and **Files** are the two
+primary Knowledge destinations. Templates are a related Documents view. Search
+remains visible and category, type, collection, tag, and health choices are
+collected in one Filters menu. **New document** is the primary collection action;
+import and repository operations are in **More**. **Content health** appears there
+when documents need attention. Existing direct links to Repository and Content
+health remain valid.
 
 When a document is open, use **Content**, **Files**, **Links**, **Review and
 publication**, and **History** as applicable. Repository evidence, keys, reuse,
