@@ -47,7 +47,11 @@ Choose **New document** and **Upload file** to make a managed file the document'
 
 ## Workspace file browser
 
-Open **Files** to search every primary-file version and attachment you are authorized to read in the active Workspace. Each row identifies the owning document, file role, media type, retained size, and creation time. Open the owning document to continue editing, or use **Download** through the same protected boundary as the document editor.
+Open **Knowledge**, then choose **Files** from **Knowledge view**, to search every
+primary-file version and attachment you are authorized to read in the active
+Workspace. Each row identifies the owning document, file role, media type, retained
+size, and creation time. Select the file name to download through the same protected
+boundary as the document editor, or open the owning document to continue editing.
 
 Files do not become independent records when they appear in this browser. Their
 ownership, authorization, retention, and recovery behavior remain attached to

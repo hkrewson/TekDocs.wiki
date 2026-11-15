@@ -76,13 +76,13 @@ renewed nor expanded.
 
 # Documentation
 
-Open **Knowledge**, then **Documents**. **Documents** and **Files** are the two
-primary Knowledge destinations. Templates are a related Documents view. Search
+Open **Knowledge** to reach Documents. Use **Knowledge view** to move among
+Documents, Templates, and Files without leaving the active workspace. Search
 remains visible and category, type, collection, tag, and health choices are
 collected in one Filters menu. **New document** is the primary collection action;
-import and repository operations are in **More**. **Content health** appears there
-when documents need attention. Existing direct links to Repository and Content
-health remain valid.
+import and repository operations are in **More**. **Needs attention** appears beside
+the filters when documents require action. Existing direct links to Repository,
+Files, and the former Content health view remain valid.
 
 When a document is open, use **Content**, **Files**, **Links**, **Review and
 publication**, and **History** as applicable. Repository evidence, keys, reuse,

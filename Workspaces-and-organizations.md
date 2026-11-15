@@ -5,9 +5,10 @@ Choose the workspace that owns the work before opening a record. The MSP workspa
 The primary navigation has seven stable task hubs: **Home**, **Clients**,
 **Knowledge**, **Operations**, **Business**, **Assurance**, and **Manage**. Opening a
 hub takes you to its first page available in the active workspace. The local
-destinations for the active hub expand directly in the sidebar. On a small screen
-the same destinations appear in the navigation drawer rather than a second page
-selector.
+destinations for multi-page hubs expand directly in the sidebar. Knowledge opens
+Documents and uses one compact **Knowledge view** selector for its supporting
+Templates and Files views. On a small screen the hub destinations remain in the
+navigation drawer and the Knowledge selector stays with the page actions.
 
 Personal settings and permission-controlled administration, including staff,
 access control, notification delivery, and system status, are in the account
