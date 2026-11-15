@@ -7,7 +7,7 @@ The `scripts/` directory contains operator, maintenance, and validation commands
 | Script | Purpose |
 |---|---|
 | `setup-production.sh` | Creates a production environment and secret files, pins published images, starts TekDocs, prints the deployment token, and removes the bootstrap boundary during finalization. |
-| `update-production.sh` | Creates a guarded backup, selects a reviewed release with `--release` (or follows upstream when omitted), checks immutable images, applies migrations, and verifies the deployment. |
+| `update-production.sh` | Lists and checks published releases, selects the newest stable release with explicit `--latest` or pins `--release`, creates a guarded backup, checks immutable images, applies migrations, and verifies the deployment. Advanced branch updates use `--upstream`. |
 | `tekdocs-backup.sh` | Creates an authenticated encrypted recovery set containing PostgreSQL data, managed media, managed Git repository bundles, and required deployment keys. |
 | `tekdocs-restore.sh` | Authenticates and restores an encrypted recovery set with explicit destructive confirmation. |
 | `generate-recovery-key.sh` | Creates the key used to encrypt and authenticate TekDocs recovery sets. |

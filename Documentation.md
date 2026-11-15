@@ -1,4 +1,94 @@
+<!-- Historical cross-Workspace migration development record. -->
+
+## Cross-Workspace reuse migration — development validation
+
+The current continuation preserves ordinary shared MSP blocks, exact client-listing
+primary references and template blocks reused without enrollment. Reviewed source
+archives retain distinct pre-Git pins; signed v13 proof distinguishes ordinary Block
+revisions from enrolled template definitions. Source/consumer authority changes are
+reviewed together with per-Workspace permission/MFA and complete live closure.
+Unshared ordinary sections stay hidden, and foreign reads grant no writes.
+
+Signed publications, PDFs and every file version retain their custody. Final
+combined Docker/browser checks, source review and exact-source hosted upgrade and
+independent restore remain completion gates. This is development at 0.9.18; the
+[remaining-gap audit](https://github.com/hkrewson/TekDocs/blob/main/planning/migrations/remaining-migration-audit.md)
+tracks additional valid shapes explicitly. This entry records development evidence,
+not a live production migration.
+
+<!-- Historical repeated shared-block migration closeout. -->
+
+## Repeated shared-block migration — validated development
+
+Source `cac36757b31d8fb5bf70ce1673bb3eb21b3b9881` was committed and pushed directly
+to main after local validation and both source-review axes cleared. Repeated
+same-Workspace shared leaves preserve position, audience and distinct pinned/live
+versions, signed publications, retained PDFs and every managed-file version.
+Missing represented Git pin history and ambiguous owned structure remain blockers.
+
+[Build 41382657365](https://github.com/hkrewson/TekDocs/actions/runs/41382657365),
+[CodeQL 41382680574](https://github.com/hkrewson/TekDocs/actions/runs/41382680574) and
+[Extended validation 41382680243](https://github.com/hkrewson/TekDocs/actions/runs/41382680243)
+passed on attempt 1 at that exact source. All eighteen database groups, 89% backend
+coverage, 795 frontend cases, five browser configurations and eight real
+publication/server journeys passed. Fresh and 0.8.46 cohorts each verified repeated
+occurrences, distinct pins, signatures, file versions, PDFs and rollback; independent
+network-isolated encrypted restore recovered them exactly. Four production images
+passed their scans and runtime rehearsals. Publication was correctly skipped for
+this development commit; v0.9.18 remains application source `81fed48f`.
+
+Local checks passed 644 migration/authoring cases, 17 final preservation/compound
+cases and eight real browser/server journeys with zero retries. Schema
+reverse/reapply, stale plans, malformed certificates, audience isolation, late
+rollback failure and retained downloads without Git were verified. Historical
+signed formats remain unchanged. Version remains 0.9.18; this does not freeze 1.x
+or authorize production migration/deployment. Existing risk/tooling and original
+browser/notification investigation obligations remained open at that checkpoint.
+
+<!-- Historical client-publication migration development record. -->
+
+Promoted Git-backed organization documents can use the client publication workflow:
+select the client edition and retention, then obtain independent approval. Existing
+client links and retained signatures/PDFs/files remain attached to their original
+publications. MSP-only/client-only sections stay in their own signed editions;
+client snapshots include referenced files and every retained primary-file version.
+Corrections replace the approved portal record only after independent approval.
+Withdrawing a correction does not reopen the older record.
+
+The implementation is in [b7db480a](https://github.com/hkrewson/TekDocs/commit/b7db480a781f09054dfb15a95b0f98014c3a6f82),
+with the reproduced browser-contract correction in
+[6963608b](https://github.com/hkrewson/TekDocs/commit/6963608bc36db78953aeb2fd568903c9ded5d7cd).
+Exact-source [Build](https://github.com/hkrewson/TekDocs/actions/runs/41347101771),
+[CodeQL](https://github.com/hkrewson/TekDocs/actions/runs/41347128442) and
+[Extended validation](https://github.com/hkrewson/TekDocs/actions/runs/41347130284)
+passed on 6963608b, attempt 1. All eighteen database groups, 89% backend coverage,
+795 frontend cases, seven live publication/server journeys, five browser
+configurations and production-image scans passed. Fresh/0.8.46 migration logs
+confirmed both client cohorts' publications, portal access, audience isolation,
+files, PDFs and rollback; independent encrypted restore recovered them exactly.
+Both source-review axes are clear. Original desktop failures and their unchanged
+red reproductions remain in the repository failure ledger; deadlines and retries
+were not weakened. Earlier unknown notification causes remain open.
+
+This is development after published 0.9.17. Version 0.9.18 preparation, production
+migration/deployment remained separate; existing risk exceptions were neither
+renewed nor expanded.
+
 # Documentation
+
+The authorized [monitored-source continuation](Monitored-source-migration) preserves
+settings, observations, local edits and retained signed files while adding
+reviewed Git updates. Source review and five live browser/server journeys passed;
+local validation and exact-source Build, CodeQL and Extended validation passed
+at `6c3824c6`, including fresh/0.8.46 migration and exact encrypted recovery.
+The bounded slice is complete; this entry records its historical validation.
+
+The [content-key migration continuation](Content-key-migration) completed its
+bounded validation. The next [diagram migration slice](Diagram-migration)
+preserves canonical source revisions and retained signed graphics. Local
+Docker/browser validation and both source reviews passed. Runtime `5b7a9314`
+also passed complete exact-source hosted validation, including fresh/upgraded
+migration and independent encrypted recovery.
 
 TekDocs opens documents as readable pages. Markdown is the canonical source; editor HTML and rendered diagrams are derived views.
 
@@ -63,6 +153,10 @@ The `0.9.6` legacy-document [copy procedure](Imports-and-migration) creates a ma
 Document settings, files, export, publication, history, sharing, and relationships remain available from the document toolbar without interrupting the reading view.
 
 ## Find and organize content
+
+The standard Documentation list retains both legacy documents and individually promoted Git-backed documents. Clearing search must preserve both kinds, with combined counts and pagination. The separate Repository content view lists repository content only.
+
+Repository content can show a Document and a Reusable fragment with the same title. These are separate parts, not revision copies: a document may compose its text from the fragment while its own raw Markdown body is empty. Use Documentation to read the composed document; the repository editor shows the selected file's raw body. Do not delete a fragment solely because its title matches a document.
 
 Documentation search examines both document titles and resolved Markdown. Results show a matching excerpt and can be narrowed by category, collection, tag, health, or document/template type. Collections provide a stable browsing group; tags are short lower-case labels and can be shared across collections.
 
@@ -145,6 +239,27 @@ Standalone Markdown, HTML, PDF, and DOCX downloads contain the frozen values and
 
 Client templates define copy, live, or retained-version behavior for each section. A rollout preview identifies additions, updates, removals, and conflicts before applying changes. Independently modified client content is not silently overwritten.
 
+### New Git-backed templates (development)
+
+Open a saved MSP Git document and select **Template settings and updates**. Enable
+**Use as a template**, choose the native reusable sections, and enable **Offer in
+the client template library**. Save the settings. The client Workspace's existing
+Templates tab lists approved sources under **Git-backed templates**.
+
+Select **Use Git-backed template**, name the client document and choose each
+section's behavior. A copy is independently editable, a live section follows the
+approved source, and a pinned section keeps its selected version. The client
+introduction is always independent.
+
+In the saved client document, **Template settings and updates** shows source
+changes. Keep local text unless you explicitly choose a replacement. Apply the
+reviewed update only after checking the choices; a changed source or destination
+requires a new review. **Make … a local copy** preserves the selected section and
+stops future source updates from affecting it. Unsupported source dependencies
+cannot be silently inherited. Earlier signed publications, PDFs and file versions
+remain intact. These controls require a future release and deployment before
+production use; no existing documents are migrated by enabling them.
+
 ## Remote sources
 
 A document may monitor a public HTTPS Markdown or HTML source. TekDocs records retrieval evidence and presents detected changes for review. A remote check never silently changes an authored revision or an immutable STATIC publication.
@@ -158,6 +273,15 @@ Files remain unavailable until they pass the configured scanning boundary. Autho
 Downloads repeat authorization, scanner-state, size, and checksum verification. One bounded byte range supports resumable or incremental reads. If PDF.js cannot parse a scanner-clean file, TekDocs does not render it and retains an explicit original-file download path. See [Files and attachments](Files-and-attachments) for supported types, limits, audit behavior, and recovery boundaries.
 
 ## Exports and STATIC publications
+
+### Promoted Git-backed document publications (0.9.16)
+
+For a supported ordinary document already promoted to Git, open it in **Documents** and select **Publish document**. The form checks the current Git source and retained history. Enter a publication reason and publish a permanent snapshot for MSP staff. The published 0.9.16 path excludes managed files. Subsequent development supports verified attachments and every primary-file version on the same bounded document shape, retaining each file in the signed snapshot. Templates, unresolved references and client delivery remain excluded. This extension needs its own release and deployment before production use. A failed readiness check blocks publication; unavailable Git content never falls back to the former database draft.
+
+Open **Publication history** in the document reader to choose an original or Git-backed retained version. Use **Publish correction** to append a new snapshot, or **Withdraw publication** and record a reason to stop its distribution. Failed operations preserve the reason so it can be reviewed and retried. Earlier signed content and PDFs remain intact and available to authorized staff. Correction remains available when a retained version is opened from a document link outside the current search results or page.
+
+A retained version has **Content**, **Downloads** and **History** sections. Use **Download PDF** under Downloads for that exact retained version, and History for the recorded decisions. In the file-backed extension, Downloads also lists every retained attachment and primary-file version; each download verifies the signed retained bytes. Every action and download still checks server permissions. This interface does not migrate documents or change their source authority. Version 0.9.16 is published with a verified updater receipt; production remains on 0.9.15 until a separate deployment.
+
 
 For the `0.9.7` transition, authorized staff can select **Git exports** in
 Integrations and include the repository Markdown snapshot, legacy documents,
@@ -233,6 +357,110 @@ Client --> Firewall --> Servers
 
 Include `accTitle` and `accDescr` in every diagram. TekDocs renders Mermaid locally with strict security settings, sanitizes the resulting SVG, and retains an accessible source view. Raw HTML, JavaScript, external diagram services, and custom CSS are not enabled.
 
-A page can render up to 20 diagrams, with a maximum of 50,000 characters per diagram. Mermaid is loaded only when a rendered page contains a Mermaid fence.
+A page can render up to 20 diagrams, with a maximum of 50,000 characters per diagram. Mermaid is loaded only when a rendered page contains a Mermaid fence. Interactive preview renders only caller-supplied source and permits at most two active previews per signed-in account so one account cannot occupy the shared renderer pool.
 
 Markdown exports preserve the canonical Mermaid source. HTML and portable ZIP exports include sanitized SVG; PDF and DOCX include a deterministic PNG. Every format retains the authored title, description, and canonical source fallback. STATIC publications retain exact SVG and PNG artifacts and bind their checksums into the signed manifest. Editable exports fall back to source if rendering is unavailable; STATIC publication stops before creation when a required graphic cannot be produced.
+
+### Shared blocks in Git-backed migration (development)
+
+Supported internal documents may migrate with same-Workspace live and pinned
+shared leaf blocks. Operators preview an explicit complete live dependency group;
+all its owners and consumers move together. Live references follow edits, while
+pinned references preserve their selected revision. Signed history, retained
+PDFs and supported owned files remain intact through rollback. Repeated
+occurrences of one Block, templates, cross-Workspace reuse and client delivery
+remain outside this boundary. This development change is separate from the
+published 0.9.16 images and production deployment.
+
+
+### Newly created Git-backed publications (development)
+
+For a saved document in **Repository content**, choose **Publish document**,
+select the audience and **Retain snapshot**. Unsaved changes must be saved and
+reviewed first. Retention checks the loaded revision; if the source changed,
+reopen and review it before retrying. A retained snapshot is not yet published.
+
+For **MSP internal**, review the retained PDF, select **Publish snapshot**, enter
+a reason and confirm. The same authorized maintainer may publish staff-only work.
+To correct it, save the revised content, retain a new snapshot and explicitly
+confirm replacement of the current publication. **Withdraw publication** records
+a reason and stops that release; older superseded publications stay superseded.
+Authorized staff retain access to history and verified PDFs. This path never
+grants client access.
+
+For **Client visible**, a different authorized reviewer accepts the retained
+snapshot. Staff then prepare the package, an independent approver authorizes it,
+and a publisher creates the signed publication. A different approver releases
+it and explicitly authorizes client access. **Refresh publication** retrieves
+another person's completed decisions. Delivery may require recent interactive
+sign-in; retry the unchanged decision explicitly after signing in. The interface
+does not bypass independent approvals, MFA, permissions or retained-file checks.
+Correction and withdrawal remove earlier portal access while retaining staff
+history and PDFs. Rejected reviews/packages require a new snapshot.
+
+Failures preserve decision reasons for review and retry. Publication controls
+apply to the selected retained snapshot; changing its live source does not
+rewrite history. This development slice does not add file-version controls,
+keys, template enrollment or monitored-source settings. Release and production
+availability require separate delivery and deployment.
+
+## Primary-file versions for new Git-backed documents (development)
+
+In the repository editor, open **Primary file versions**. Choose a file and select
+**Upload primary file**. To replace it, choose the replacement, confirm the current
+version shown, then select **Replace primary file**. Every accepted upload passes
+the configured scanner and appends a retained version; it never overwrites an
+older version or saves unfinished Markdown.
+
+If another edit changed the current file, TekDocs keeps your selected file in the
+browser. Use **Refresh file versions**, review the new current version and confirm
+replacement again. Nothing retries automatically. **Cancel selected file** clears
+only that file selection. Leaving the editor protects unfinished file and Markdown
+drafts, and navigation waits for an active transfer to finish.
+
+Download any listed version with its **Download** control; failures remain in the
+panel and can be retried. More than 25 versions are paged. A history change during
+paging requires refresh so an incomplete or duplicate list is not shown as
+complete. File versions retained by a signed publication stay tied to that
+publication after replacement. Live primary files remain staff-only; client access
+continues through separately approved and delivered signed publications.
+
+Documents already promoted to Git keep their earlier file versions in the same
+history. A document still using the older editor must manage its files there;
+a repository shadow cannot add versions.
+
+This is 0.9.18 development functionality. It does not migrate or alter existing
+documents, add a PDF viewer, or constitute a production deployment.
+
+Development verification (November 3, 2026): primary-file controls at `61908a2c`
+passed the complete browser/server journey, supported upgrades and independent
+encrypted restore. Retained primary versions, signed publications and PDFs were
+verified exactly. This is development evidence, not a production deployment or
+aggregate 1.0 acceptance. See the repository's primary-file task record for
+commit-bound CI evidence and the retained intermittent browser-failure notes.
+
+### Keys and references in new Git documents
+
+In a saved Git document, open **Keys and references**. Use **Binding name** and
+**Find a record or reusable fragment**, then **Bind key** beside a permitted
+record or fragment. Use **Insert key for …** to insert a field or reusable
+fragment's content, or **Insert reference** to insert an entity card. Nested
+fragment keys use the consuming document's bindings. Targets must belong to the
+same Workspace. Use **Remove binding** to retire a declaration from the draft.
+
+Choose **Save to Git** to save the bindings and Markdown together. A denied or
+conflicting save keeps the draft. A changed saved source requires explicit reload;
+review unsaved work first. Cancel an unfinished binding name before publishing.
+The saved-source report shows resolved, withheld or unavailable states without
+revealing field values. Promoted legacy bindings remain read-only.
+
+Signed snapshots and publications retain their original field values, fragment
+text, entity cards, files and PDFs after live records or bindings change. Clients
+receive only the separately approved publication, not live keys or source proof.
+This is 0.9.18 development functionality; it does not migrate existing documents
+or constitute a production deployment.
+
+New native content-key bindings accept native fragments only. Legacy Block-backed
+fragments (including copied, promoted, rolled-back and archived sources) remain
+in their existing workflow; their IDs cannot bypass legacy permissions through
+a native binding. Existing documents and publications are not rewritten.

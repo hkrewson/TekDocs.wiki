@@ -22,13 +22,24 @@ frontend, diagram renderer and Mailpit must pass the applicable identity and
 readiness checks before success is recorded. No manual receipt commit, upstream
 branch repair or Compose edit is required.
 
+After the updater is installed, inspect releases without changing services:
+
+```bash
+scripts/update-production.sh --check
+scripts/update-production.sh --list-releases
+```
+
+Use explicit `--latest` for the newest published stable release, or retain
+`--release vMAJOR.MINOR.PATCH` when you want a specific version. Calling the
+script without arguments displays guidance and does not update TekDocs.
+
 Release Compose files are read from a temporary snapshot with the existing Compose
 project directory, preserving project volumes and deployment configuration. The
 tooling checkout is unchanged. Use `.env`'s `TEKDOCS_DEPLOYED_COMMIT` and running
 container image references to identify the deployment; `git rev-parse HEAD` identifies
-tooling in this mode. The snapshot is removed at exit. Without `--release`, updates
-continue to follow the tooling branch's upstream and do not automatically select a
-published version.
+tooling in this mode. The snapshot is removed at exit. Advanced branch updates use
+explicit `--upstream`; older selector-free invocations with update options retain
+that behavior temporarily with a deprecation warning.
 
 ## Apply an upgrade
 

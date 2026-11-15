@@ -14,6 +14,15 @@ Do not combine record families in one CSV or submit credentials. Unsupported att
 
 Copying legacy documents into managed Git is a separate, guarded migration workflow; a copy does not automatically transfer read/write authority.
 
+For a manual move of a small installation, the local
+[Markdown copy tool](Markdown-document-copy)
+exports current accessible document text to a new private folder with an index of
+saved files, empty documents and failures. Review every copy before retiring the
+originals. This excludes historical revisions, independent fragments,
+publication records, PDFs and file bytes; download wanted files separately.
+Native Git-only copies can retain TekDocs-specific references requiring manual
+review. The tool does not delete documents or reset an installation.
+
 See [Documentation](Documentation) and [Files and attachments](Files-and-attachments).
 
 ## Reviewed source

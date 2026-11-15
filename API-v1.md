@@ -12,6 +12,21 @@ Use idempotency only for operations whose contract advertises it. Retain stable 
 
 See [Integrations and API](Integrations-and-API), [Imports and migration](Imports-and-migration) and [Security model](Security-model).
 
+## Git-native document discovery
+
+Ordinary document list/search includes exact-Workspace native Git documents as
+well as older/promoted documents. `repository_native: true` identifies a discovery
+summary whose `id`/`content_id` are the native content UUID. Open it through the
+repository editor/reader. Legacy lifecycle fields are unpopulated in that summary;
+use repository APIs for actual files and publication evidence. Native reads do
+not imply portal publication. Stale accepted/indexed state fails visibly.
+
+Repository document-list items also expose `repository_native`; a false value
+includes retained archived legacy rows. A cross-checked exporter can therefore
+avoid treating an archived/shadow copy omitted by ordinary search as a new native
+document. Native-only enumeration with unknown ownership must be reported as
+incomplete rather than guessed. See [Markdown copies](Markdown-document-copy).
+
 ## Reviewed source
 
 [Engineering reference](https://github.com/hkrewson/TekDocs/blob/05abb130625ae875c58253e309ba6821ee89ed66/README.md).
