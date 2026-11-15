@@ -2,6 +2,20 @@
 
 Start with the page for your task. Available actions depend on your role and workspace.
 
+The application uses seven task hubs:
+
+- **Home:** overview, reminders, and activity
+- **Clients:** organizations, people, and sites
+- **Knowledge:** documentation and files
+- **Operations:** assets, licenses, networks, domains, certificates, and credential references
+- **Business:** services, vendors, products, invoices, and stock
+- **Assurance:** compliance and the recycle bin
+- **Manage:** integrations, custom fields, and taxonomies
+
+Each hub opens its first authorized page and shows a local page navigation row.
+On small screens, use the labeled section selector. Account and administrative
+pages are in the account menu.
+
 - [Home](Home)
 - [Roadmap](Roadmap)
 - [TekDocs Setup](TekDocs-Setup)

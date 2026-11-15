@@ -2,6 +2,17 @@
 
 Choose the workspace that owns the work before opening a record. The MSP workspace holds MSP-owned information; an organization workspace holds that organization's information. Moving between workspaces changes the available records and actions.
 
+The primary navigation has seven stable task hubs: **Home**, **Clients**,
+**Knowledge**, **Operations**, **Business**, **Assurance**, and **Manage**. Opening a
+hub takes you to its first page available in the active workspace. The local
+navigation across the top lists the other available pages in that hub; on a small
+screen it becomes a labeled section selector.
+
+Personal settings and permission-controlled administration, including staff,
+access control, notification delivery, and system status, are in the account
+menu. A missing navigation entry does not grant or remove access: workspace
+capabilities and server authorization remain authoritative.
+
 ## Working safely
 
 - Confirm the workspace name before creating documents, inventory or relationships.

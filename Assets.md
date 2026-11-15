@@ -4,7 +4,20 @@ Assets record hardware or software inventory in the owning workspace. Keep ident
 
 ## Maintain an asset
 
-Search for the existing item before creating another record. Review identifiers and ownership, then add supported relationships and documentation. Use history and linked records to understand previous assignments or changes rather than overwriting context with unrelated details.
+Open **Operations**, then **Assets**. Search for the existing item before creating
+another record. Search stays visible; type, status, assignment, warranty, and site
+filters are in the Filters menu. **New asset** is the primary collection action.
+CSV transfer and column configuration are secondary utilities.
+
+Selecting an asset opens a quick drawer without losing the list position or
+filters. Use **Open full page** when more room is useful. Both views keep the same
+record sections: Overview, Specifications, Documentation, Network for hardware or
+Installation for software, Related, and History. Closing the drawer returns focus
+to the asset that opened it.
+
+Review identifiers and ownership, then add supported relationships and
+documentation. Use history and linked records to understand previous assignments
+or changes rather than overwriting context with unrelated details.
 
 A reader may see the supplier identity needed to understand an accessible asset without receiving general read access to that supplier's workspace. If the asset itself is unavailable, check the owning organization and account assignment.
 

@@ -76,6 +76,19 @@ renewed nor expanded.
 
 # Documentation
 
+Open **Knowledge**, then **Documentation**. The local views are **Documents**,
+**Templates**, **Repository**, and **Content health**. Search remains visible and
+category, type, collection, tag, and health choices are collected in one Filters
+menu. **New document** is the primary collection action; import and repository
+operations remain available as secondary tools.
+
+When a document is open, use **Content**, **Files**, **Links**, **Review and
+publication**, and **History** as applicable. Repository evidence, keys, reuse,
+remote-source handling, and other source-specific operations appear in context.
+Markdown remains canonical. TekDocs continues to protect unsaved work, surface
+revision conflicts, require independent review where configured, and retain
+publication and repository evidence.
+
 The authorized [monitored-source continuation](Monitored-source-migration) preserves
 settings, observations, local edits and retained signed files while adding
 reviewed Git updates. Source review and five live browser/server journeys passed;
