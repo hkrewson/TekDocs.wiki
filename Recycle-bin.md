@@ -3,7 +3,8 @@
 The recycle and archive workflows preserve record lifecycle context while controlling what is available for ordinary work. Available actions depend on the record type and your permissions.
 
 Open **Manage**, then **Recycle bin**. It is an administrative recovery surface,
-not compliance evidence, so it is not part of Assurance.
+not compliance evidence, so it is not part of Assurance. The page count and type
+filter describe the currently available recovery set in the active workspace.
 
 ## Recover a record
 

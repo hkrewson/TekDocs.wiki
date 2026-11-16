@@ -6,7 +6,9 @@ Open **Manage**, then **Data model**. **Fields** defines additional values on
 organizations, people, sites, and locations. **Categories and tags** defines the
 controlled term lists used to organize documents and other supported records. The
 older word “taxonomy” still appears in API and route names, but the interface uses
-the task the feature performs.
+the task the feature performs. Use the **Data model view** selector to move between
+these system-wide definitions. An organization workspace shows Fields directly
+because category definitions are managed at the MSP level.
 
 ## Use custom fields
 
