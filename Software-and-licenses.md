@@ -4,7 +4,12 @@ Software inventory records installations and their relationships to assets. Lice
 
 ## Review license use
 
-Open the owning workspace, locate the license, and review its assignments and related software or assets. Keep renewal ownership and dates current. Check history when an installation or seat assignment changes.
+Open **Operations → Licenses** in the owning workspace. Search remains visible;
+kind and status are available from **Filters**. Select the license name to review
+its assignments, renewal details, and related software or assets. **New license**
+is available only to authorized users.
+
+Keep renewal ownership and dates current. Check history when an installation or seat assignment changes.
 
 Do not treat a recorded seat count as automatic proof of legal entitlement or vendor compliance. Retain the authoritative contract or purchasing reference where your process requires it. A license record does not install, activate or remove software on a device.
 

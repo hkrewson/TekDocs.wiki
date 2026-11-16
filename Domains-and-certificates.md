@@ -4,6 +4,11 @@ Domain records retain registration, renewal ownership and related hostnames. Mon
 
 ## Review monitoring
 
+Open **Operations → Domains** to review registration records or
+**Operations → Certificates** to work from monitored TLS endpoints. Search stays
+visible, and Domain status is available from **Filters**. Select a domain to open
+its record and monitoring evidence without losing the collection state.
+
 Confirm the domain or hostname belongs to the active workspace. Review dates, responsibility and monitoring configuration. When a check reports a change or failure, inspect its time and status before changing the documented record. A stale observation is not current verification.
 
 Certificate checks report bounded metadata and trust/hostname results. They are monitoring evidence, not certificate issuance or renewal automation. Supported monitoring destinations are constrained by the application's egress policy; private or unsupported endpoints may be rejected.
