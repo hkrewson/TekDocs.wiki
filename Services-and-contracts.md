@@ -4,6 +4,11 @@ Service and contract records connect commercial context to the relevant workspac
 
 ## Maintain commercial context
 
+Open **Business**, then **Services**. The collection keeps search and filters
+together, shows the record count with the page title, and uses **New contract** as
+the single creation action. Open a contract by its name to review Overview,
+Costs, Relationships, and History as permitted.
+
 Confirm the customer or supplier workspace, review existing records, and enter the applicable service or contract details. Relate assets, licenses and other supported objects where that relationship helps future work. Keep renewal responsibility explicit and review relevant dates regularly.
 
 Recorded commercial details do not replace the signed agreement, legal review, accounting ledger or payment system. Field permissions may restrict cost information even when a user can read the associated operational record.

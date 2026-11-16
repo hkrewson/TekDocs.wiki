@@ -4,6 +4,13 @@ Invoices support reviewable drafts and immutable issued records with retained PD
 
 ## Prepare and issue
 
+Open a client workspace, choose **Business**, then **Invoices**. Search, status
+filters, columns, and paging operate on the invoice collection. **New draft** is
+the primary collection action. Authorized users can use **Invoice view** to work
+with recurring schedules; the selected view survives refresh and browser
+history. Opening an invoice leaves the recurring-schedule view and focuses the
+chosen record.
+
 Create the draft for the intended client. Review sender and bill-to details, billing units, lines, pricing and payment instructions before issuance. Use the supported revision workflow when an issued invoice needs a linked correction rather than treating the issued record as an editable draft.
 
 Review export and delivery results separately from issuance. Client portal access is limited to the exact authorized client; a delivery attempt does not itself grant portal access or prove receipt.
