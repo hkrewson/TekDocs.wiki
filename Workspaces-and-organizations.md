@@ -18,7 +18,10 @@ form or **View reminders** for the complete schedule. The form asks for a relate
 record, title, and due date first; area, advance notice, and recurrence are under
 **Options**. Only records that support reminders appear in the related-record
 search, and choosing one selects its matching area. Calendar download is under
-**More** on the reminder schedule. A reminder loading failure
+**More** on the reminder schedule. An empty schedule stays focused on **New
+reminder**; search and filters appear after reminders exist. If a search has no
+matches, those controls remain available so you can clear or revise it. A
+reminder loading failure
 does not hide organization details or other Home content. Administrative Activity
 remains under System status and at its existing direct links rather than appearing
 as a second Home feed.
