@@ -91,6 +91,13 @@ Markdown remains canonical. TekDocs continues to protect unsaved work, surface
 revision conflicts, require independent review where configured, and retain
 publication and repository evidence.
 
+Open **Repository content** from **More** when a canonical Git-backed file needs
+direct authoring. The header keeps **Back to documentation**, **New Markdown
+file**, and a **Repository exports** menu. After selecting a saved file, use
+**File exports** beside **Save to Git** for Markdown, HTML, PDF, or DOCX. The
+saved-revision, sensitive-value, and backup boundaries appear with those export
+choices instead of occupying the authoring page at all times.
+
 The authorized [monitored-source continuation](Monitored-source-migration) preserves
 settings, observations, local edits and retained signed files while adding
 reviewed Git updates. Source review and five live browser/server journeys passed;
