@@ -13,6 +13,12 @@ Use the authorized invitation workflow for an account. Review the person's role,
 
 Review role changes and organization assignments independently. Client portal users should receive access to the intended client only. Test the resulting boundary with the actual account, including an unavailable sibling organization.
 
+The client portal has two views: **Documents** and **Invoices**. Documents shared
+through either supported publication path appear together; clients do not need to
+choose a storage or approval pipeline. Existing document notification and saved
+links continue to open the authorized document directly. Withdrawal, replacement,
+or a lost organization assignment removes access without exposing another client.
+
 Do not share invitation links, authentication codes or account credentials in documentation.
 
 See [Account security](Account-security) and [Roles and permissions](Roles-and-permissions).
