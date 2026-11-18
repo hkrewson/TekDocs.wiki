@@ -16,7 +16,8 @@ Each hub opens its first authorized page. The active hub expands its available
 destinations in the sidebar; the same hierarchy is in the mobile navigation
 drawer. Personal settings and permission-aware administration are in the account
 menu. Activity is available through System status, and the complete reminder
-agenda is linked from the Home work queue.
+agenda and reminder creation are available directly from Home in the active
+workspace.
 
 - [Home](Home)
 - [Roadmap](Roadmap)

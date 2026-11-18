@@ -10,6 +10,15 @@ Documents and uses one compact **Knowledge view** selector for its supporting
 Templates and Files views. On a small screen the hub destinations remain in the
 navigation drawer and the Knowledge selector stays with the page actions.
 
+**Home** is scoped to the active workspace. MSP Home offers first-organization
+setup only until an organization exists, then keeps the reminder agenda as its
+working action. Organization Home shows the same agenda when reminders are
+available there. Choose **New reminder** to open the existing scoped reminder
+form or **View reminders** for the complete schedule. A reminder loading failure
+does not hide organization details or other Home content. Administrative Activity
+remains under System status and at its existing direct links rather than appearing
+as a second Home feed.
+
 Personal settings and permission-controlled administration, including staff,
 access control, notification delivery, and system status, are in the account
 menu. A missing navigation entry does not grant or remove access: workspace
