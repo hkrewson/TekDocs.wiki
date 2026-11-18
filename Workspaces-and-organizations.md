@@ -14,7 +14,11 @@ navigation drawer and the Knowledge selector stays with the page actions.
 setup only until an organization exists, then keeps the reminder agenda as its
 working action. Organization Home shows the same agenda when reminders are
 available there. Choose **New reminder** to open the existing scoped reminder
-form or **View reminders** for the complete schedule. A reminder loading failure
+form or **View reminders** for the complete schedule. The form asks for a related
+record, title, and due date first; area, advance notice, and recurrence are under
+**Options**. Only records that support reminders appear in the related-record
+search, and choosing one selects its matching area. Calendar download is under
+**More** on the reminder schedule. A reminder loading failure
 does not hide organization details or other Home content. Administrative Activity
 remains under System status and at its existing direct links rather than appearing
 as a second Home feed.
