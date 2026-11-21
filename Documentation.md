@@ -91,12 +91,24 @@ Markdown remains canonical. TekDocs continues to protect unsaved work, surface
 revision conflicts, require independent review where configured, and retain
 publication and repository evidence.
 
-Open **Repository content** from **More** when a canonical Git-backed file needs
-direct authoring. The header keeps **Back to documentation**, **New Markdown
-file**, and a **Repository exports** menu. After selecting a saved file, use
-**File exports** beside **Save to Git** for Markdown, HTML, PDF, or DOCX. The
-saved-revision, sensitive-value, and backup boundaries appear with those export
-choices instead of occupying the authoring page at all times.
+Open **Repository content** from **More** to browse canonical documents and
+reusable content directly. Git-backed documents use the same visual Markdown
+editor as other documents. The header provides **Documents**, **More**, and one
+primary **New document** action; saving is simply **Save**.
+
+Type `/` in the editor to link another document, insert reusable content,
+reference an authorized record, or add a file. Each content picker starts empty
+and searches only after text is entered, so a large asset or network inventory is
+not rendered as one list. Record references are ordinary links. Open
+**Variables** under **Document tools** only when a saved document needs named,
+field-level values such as a site name or address.
+
+Repository path and portable metadata are under **Source details**. Attached
+files, template and source settings, primary-file versions, and publication
+history are collapsed until opened. Use **File exports** beside **Save** for the
+current document's Markdown, HTML, PDF, or DOCX; workspace-level source exports
+remain in **More**. These controls preserve repository evidence and conflict
+handling without making Git provenance part of routine authoring.
 
 The authorized [monitored-source continuation](Monitored-source-migration) preserves
 settings, observations, local edits and retained signed files while adding
@@ -124,8 +136,9 @@ remain authoritative. The same status separately flags template/enrollment,
 primary-file, field-key, and review-workflow state that still needs handoff
 parity, even if the Markdown copy is in sync.
 
-The separate staff-only **Repository content** editor works with canonical
-Git-backed Markdown documents and reusable fragments in the selected Workspace.
+The staff-only **Repository content** workspace works with canonical Git-backed
+Markdown documents and reusable fragments in the selected Workspace, using the
+same visual/source/preview editor modes as other documents.
 Its **Download loaded Markdown file** control saves the exact source and portable
 frontmatter from the Git revision shown in the editor. Unsaved browser edits
 are not included. This is one editable source file, not a complete bundle of
