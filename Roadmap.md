@@ -28,10 +28,13 @@ validation and interface acceptance stay open.
 The [slice 1 evidence](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-slice-1.md)
 records passing ML-DSA-65 probes in the existing local ARM64 services. The
 [maintained CMS adapter](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-cms-adapter.md)
-now uses pyHanko with required Ed25519 and ML-DSA-65 signatures and has passed
-local compatibility/recovery checks. Production-image/AMD64 gates are prepared
-in CI, with hosted results pending. Existing application signing and backup
-formats remain unchanged; post-quantum issuance is not enabled.
+uses pyHanko with required Ed25519 and ML-DSA-65 signatures. Slice 1 is complete:
+local compatibility/recovery checks and all 49 executed jobs in
+[hosted run 49213292690](https://github.com/hkrewson/TekDocs/actions/runs/49213292690)
+passed, including AMD64 production, image scans, upgrades and backup recovery.
+Django 5.2.20 resolves the nine dependency advisories. Existing application signing
+and backup formats remain unchanged; post-quantum issuance is not enabled.
+Slice 2 is the historical verification boundary and compatibility-fixture matrix.
 
 ## Previous post-1.0 interface priority
 

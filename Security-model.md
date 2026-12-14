@@ -7,8 +7,11 @@ TekDocs combines application policy checks with database isolation. Tenant and o
 Post-quantum signing is in staged development. A dormant pyHanko CMS adapter
 requires both Ed25519 and ML-DSA-65 signatures against explicitly trusted
 certificates and rejects malformed or incomplete signer sets. Local tests cover
-historical-signature and encrypted-key recovery compatibility; exact production
-image and AMD64 CI results remain pending. Current application publications keep
+historical-signature and encrypted-key recovery compatibility. Exact production
+AMD64 validation and full upgrade/recovery assurance passed in
+[run 49213292690](https://github.com/hkrewson/TekDocs/actions/runs/49213292690);
+slice 1 is complete. Django 5.2.20 fixes all nine recorded Django advisories, and
+all four production image scans pass. Current application publications keep
 their existing Ed25519 format, and backup formats are unchanged. This is not a
 claim that the application, transports or deployments are post-quantum ready.
 See the [adapter evidence and remaining gates](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-cms-adapter.md).
