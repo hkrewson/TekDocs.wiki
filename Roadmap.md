@@ -14,9 +14,28 @@ authority. All six remaining automatic legacy-migration shapes are optional
 future work. Existing data, repositories, files, publications and volumes remain
 preserved. Production deployment remains a separate operator decision.
 
-## First post-1.0 priority
+## Next engineering priority — December 13, 2026
 
-Begin the end-to-end interface rework: inventory routes and representative task
+Post-quantum application signing is the next priority. The
+[TD-PQ-001 implementation plan](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-signing.md)
+sequences compatible historical verification, recoverable signing-key custody,
+new signature issuance and mixed-history recovery before release acceptance.
+Existing signatures and retained files remain unchanged; old backups must remain
+restorable. This is planned work, not a completed post-quantum capability or a
+claim about TLS, SSH or external-provider cryptography. Remaining maintenance
+validation and interface acceptance stay open.
+
+The [slice 1 evidence](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-slice-1.md)
+records passing ML-DSA-65 probes in the existing local ARM64 services. The
+[maintained CMS adapter](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-cms-adapter.md)
+now uses pyHanko with required Ed25519 and ML-DSA-65 signatures and has passed
+local compatibility/recovery checks. Production-image/AMD64 gates are prepared
+in CI, with hosted results pending. Existing application signing and backup
+formats remain unchanged; post-quantum issuance is not enabled.
+
+## Previous post-1.0 interface priority
+
+The prior priority was the end-to-end interface rework: inventory routes and representative task
 journeys, agree a simpler navigation model and interaction principles, then review
 a small set of complete workflow prototypes before broad implementation. The goal
 is less unnecessary prose, clearer controls and forms, fewer avoidable steps and a
