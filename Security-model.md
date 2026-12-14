@@ -16,6 +16,13 @@ their existing Ed25519 format, and backup formats are unchanged. This is not a
 claim that the application, transports or deployments are post-quantum ready.
 See the [adapter evidence and remaining gates](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-cms-adapter.md).
 
+[Slice 2](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-slice-2.md)
+centralizes legacy cryptographic verification while retaining separate custody
+and access checks. Frozen public-only fixtures cover all 21 historical profiles.
+Compliance v1 still proves embedded-key integrity, not issuer trust; invoice v1
+still lacks a persisted issuance manifest for full custody verification. Local Docker validation passes; hosted
+acceptance remains pending. Existing signatures and recovery formats are preserved.
+
 Browser sessions use CSRF protection. API tokens have separate scope and route rules. Client portal users receive exact-client access to authorized retained material, not general staff access. Markdown and diagrams are treated as untrusted content; managed files and external requests pass dedicated intake and egress controls.
 
 Deployment keys and provider credentials require protected custody. TekDocs stores customer credential references rather than customer secret values. A host or database administrator remains trusted; application isolation is not protection against that administrator.
