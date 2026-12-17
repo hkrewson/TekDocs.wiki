@@ -35,10 +35,14 @@ passed, including AMD64 production, image scans, upgrades and backup recovery.
 Django 5.2.20 resolves the nine dependency advisories. Existing application signing
 and backup formats remain unchanged; post-quantum issuance is not enabled.
 Slice 2 is the historical verification boundary and compatibility-fixture matrix.
-Its [local implementation](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-slice-2.md)
-centralizes verification and freezes 21 historical signature profiles. Local
-Docker validation passes; hosted acceptance remains pending. No new issuance or
-backup format is introduced.
+Its [implementation and evidence](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-slice-2.md)
+centralize verification and freeze 21 historical signature profiles. Slice 2 is
+complete: local Docker validation and all 49 executed jobs in
+[run 49996551415](https://github.com/hkrewson/TekDocs/actions/runs/49996551415) pass on `b19bdcc9`, including exact production/AMD64,
+supported upgrades and backup recovery. The reproduced Mailpit scan blocker is
+fixed; all four image scans pass. No new issuance or backup format is introduced.
+Key registry/custody and mixed-history recovery remain later gates; six separate
+frontend development-dependency alerts remain maintenance work.
 
 ## Previous post-1.0 interface priority
 

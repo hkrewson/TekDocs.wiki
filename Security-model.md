@@ -20,8 +20,14 @@ See the [adapter evidence and remaining gates](https://github.com/hkrewson/TekDo
 centralizes legacy cryptographic verification while retaining separate custody
 and access checks. Frozen public-only fixtures cover all 21 historical profiles.
 Compliance v1 still proves embedded-key integrity, not issuer trust; invoice v1
-still lacks a persisted issuance manifest for full custody verification. Local Docker validation passes; hosted
-acceptance remains pending. Existing signatures and recovery formats are preserved.
+still lacks a persisted issuance manifest for full custody verification. Local Docker
+validation and all 49 executed jobs in [run 49996551415](https://github.com/hkrewson/TekDocs/actions/runs/49996551415) pass on
+`b19bdcc9`, including exact AMD64 production, all four image scans, supported
+upgrades and backup recovery. Slice 2 is complete. The Mailpit scan blocker was
+reproduced and fixed with Go 1.27.5 and x/net 0.64.0. Existing signatures and
+recovery formats are preserved; new post-quantum issuance remains disabled.
+[Retained closeout evidence](https://github.com/hkrewson/TekDocs/blob/main/planning/post-quantum-slice-2-hosted-evidence.json)
+records the results and six separate open frontend development-dependency alerts.
 
 Browser sessions use CSRF protection. API tokens have separate scope and route rules. Client portal users receive exact-client access to authorized retained material, not general staff access. Markdown and diagrams are treated as untrusted content; managed files and external requests pass dedicated intake and egress controls.
 
